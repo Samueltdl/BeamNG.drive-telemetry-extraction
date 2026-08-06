@@ -1,12 +1,12 @@
 # Coordenadas de Spawn
 POSICAO_LARGADA = (-190.429, -158.714, 119.543) # Posição de largada do carro (x, y, z)
-ANGULO_GRAUS = -125.534 # Ângulo de largada do carro (em graus, sentido anti-horário)
+ANGULO_GRAUS = -126.534 # Ângulo de largada do carro (em graus, sentido anti-horário)
 
 # Configurações da Puxada
 NUM_PUXADAS = 3 # Número de puxadas por sessão
 MAX_STEPS = 1500  # Limite de passos por puxada (aprox. 1 minuto a 25Hz)
 ROTA_IDEAL_TROCA = 6500 # Limite de rotação para troca de marcha (RPM)
-VELOCIDADE_FINAL_KMH = 110 # Velocidade final em km/h (aprox. 30m/s)
+DISTANCIA_ALVO_METROS = 201 # Distância alvo em metros
 
 # COLUNAS DO CSV (organizadas por categoria)
 COLUNAS = [
