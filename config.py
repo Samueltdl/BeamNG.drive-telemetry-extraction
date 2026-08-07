@@ -5,7 +5,6 @@ ANGULO_GRAUS = -126.534 # Ângulo de largada do carro (em graus, sentido anti-ho
 # Configurações da Puxada
 NUM_PUXADAS = 3 # Número de puxadas por sessão
 MAX_STEPS = 1500  # Limite de passos por puxada (aprox. 1 minuto a 25Hz)
-ROTA_IDEAL_TROCA = 6500 # Limite de rotação para troca de marcha (RPM)
 DISTANCIA_ALVO_METROS = 201 # Distância alvo em metros
 
 # COLUNAS DO CSV (organizadas por categoria)

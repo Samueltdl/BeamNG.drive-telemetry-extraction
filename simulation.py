@@ -19,7 +19,7 @@ def conectar_beamng():
 def configurar_cenario(bng):
     print("\n🛣️ Criando o cenário e veículo...")
     scenario = Scenario('west_coast_usa', 'arrancada')
-    vehicle = Vehicle('carro_teste', model='etk800', part_config='drag')
+    vehicle = Vehicle('carro_teste', model='etki')
 
     # Calcula Quaternion para posição e rotação do veículo com base no ângulo de largada
     eixo_z = math.sin(math.radians(ANGULO_GRAUS) / 2)
@@ -39,6 +39,6 @@ def configurar_cenario(bng):
     vehicle.sensors.attach('electrics', electrics)
     vehicle.sensors.attach('damage', damage)
     vehicle.ai.set_mode('disabled') # Desativa a IA para controle manual do veículo
-    vehicle.set_shift_mode('realistic_manual_auto_clutch') # Define o câmbio como manual, mas o próprio jogo é quem controla o acionamento da embreagem
+    vehicle.set_shift_mode('arcade') # Define o câmbio como "arcade", que basicamente troca as marchas sozinho
 
     return scenario, vehicle, ROT_QUAT

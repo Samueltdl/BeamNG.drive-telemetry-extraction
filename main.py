@@ -30,12 +30,11 @@ def main():
             writer = csv.DictWriter(f, fieldnames=config.COLUNAS)
             writer.writeheader()
             
-            marcha_atual = 2 # No BeamNG.drive, a marcha 1 é referente ao neutro, por isso a 1ª marcha real é a 2
             estado_corrida = 'acelerando' # 'acelerando' ou 'freando'
             odometer_inicial = None # Será definido na primeira iteração do loop
 
             # Arranca, vira o volante reto (0.0) e engata a 1ª marcha real (marcha 2 no BeamNG.drive)
-            vehicle.control(throttle=1.0, steering=0.0, brake=0.0, gear=marcha_atual)
+            vehicle.control(throttle=1.0, steering=0.0, brake=0.0)
 
             for step in range(config.MAX_STEPS): # Roda o número de puxadas definidas no arquivo config.py
                 bng.step(1) # Avança a simulação em 1 passo (aprox. 0.05s a 20Hz)
@@ -64,19 +63,16 @@ def main():
                 # A lógica de troca de marchas e frenagem é baseada no estado atual da corrida
                 # Essa lógica de troca de machas não está funcionando bem, precisa ser arrumada mais adiante
                 if estado_corrida == 'acelerando':
-                    if rpm_atual >= config.ROTA_IDEAL_TROCA: 
-                        marcha_atual += 1
-                        vehicle.control(gear=marcha_atual)
-                        print(f"   [SHIFT] Marcha {marcha_atual} engatada! (RPM: {rpm_atual:.0f})")
 
                     # Se o carro chegou na distância percorrida alvo, aciona os freios
                     if distancia_percorrida >= config.DISTANCIA_ALVO_METROS:
                         print(f"   🛑 Fim da pista! {distancia_percorrida}m percorridos. Acionando freios... (Vel: {vel_atual:.0f} km/h)")
-                        vehicle.control(throttle=0.0, brake=1.0, gear=2)
+                        vehicle.control(throttle=0.0, brake=1.0)
                         estado_corrida = 'freando'
                 
                 elif estado_corrida == 'freando':
-                    if vel_atual < 2.0:
+                    if vel_atual < 1.0:
+                        vehicle.control(throttle=0.0, brake=0.0)
                         print(f"   ✅ Carro parado. Encerrando coleta {puxada_atual}.")
                         break 
                 
