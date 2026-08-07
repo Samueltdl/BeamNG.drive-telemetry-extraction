@@ -1,4 +1,4 @@
-import csv, time
+import csv, time, math
 from simulation import conectar_beamng, configurar_cenario
 from telemetry import extrair_linha, arredondar_linha
 import config
@@ -6,7 +6,7 @@ import config
 def main():
     # 1. SETUP INICIAL
     bng = conectar_beamng()
-    scenario, vehicle = configurar_cenario(bng)
+    scenario, vehicle, ROT_QUAT = configurar_cenario(bng)
 
     # 2. LOOP DE PUXADAS
     for puxada_atual in range(1, config.NUM_PUXADAS + 1):
@@ -18,8 +18,9 @@ def main():
 
         # Se não for a primeira puxada, reseta a física e o cenário
         if puxada_atual > 1:
-            print("⏪ Resetando cenário e danos do veículo...")
-            bng.scenario.restart()
+            print("⏪ Teletransportando o carro para a largada (MANTENDO CONDIÇÕES FÍSICAS)...")
+            # Teletranspotando o veículo de volta para a largada, porém mantendo as condições físicas e de desgaste provocadas pela puxada
+            vehicle.teleport(pos=config.POSICAO_LARGADA, rot_quat=ROT_QUAT, reset=False)
             time.sleep(2) # Pausa para a suspensão do carro assentar no chão
             
         print("🔥 LARGADA! Acelerador em 100%...")
@@ -46,7 +47,7 @@ def main():
                 odometer_atual = e.get('odometer', 0) or 0
                 rpm_atual = e.get('rpm', 0) or 0
                 vel_atual = (e.get('wheelspeed', 0) or 0) * 3.6
-
+                
                 # Registra a posição zero na largada
                 if odometer_inicial is None:
                     odometer_inicial = odometer_atual
