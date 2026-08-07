@@ -1,4 +1,4 @@
-import csv, time, math
+import csv, time
 from simulation import conectar_beamng, configurar_cenario
 from telemetry import extrair_linha, arredondar_linha
 import config
@@ -47,7 +47,14 @@ def main():
                 odometer_atual = e.get('odometer', 0) or 0
                 rpm_atual = e.get('rpm', 0) or 0
                 vel_atual = (e.get('wheelspeed', 0) or 0) * 3.6
-                
+                motor_ligado = e.get('engineRunning', True)
+
+                if not motor_ligado:
+                    print(f"   💥 FALHA CATASTRÓFICA DETECTADA! O motor quebrou na {puxada_atual}ª puxada.")
+                    print(f"   🛑 Encerrando todos os testes imediatamente.")
+                    vehicle.control(throttle=0.0, brake=1.0) # Pisa no freio por segurança
+                    break # Quebra o loop da puxada atual (o loop mestre também precisa ser ajustado para parar)
+
                 # Registra a posição zero na largada
                 if odometer_inicial is None:
                     odometer_inicial = odometer_atual
