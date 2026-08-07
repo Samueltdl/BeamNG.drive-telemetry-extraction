@@ -24,8 +24,9 @@ def configurar_cenario(bng):
     # Calcula Quaternion para posição e rotação do veículo com base no ângulo de largada
     eixo_z = math.sin(math.radians(ANGULO_GRAUS) / 2)
     eixo_w = math.cos(math.radians(ANGULO_GRAUS) / 2)
+    ROT_QUAT= (0.0, 0.0, eixo_z, eixo_w) # Armazena rotação do veículo na pista para ser usada no teleporte de volta para a largada posteriormente
 
-    scenario.add_vehicle(vehicle, pos=POSICAO_LARGADA, rot_quat=(0.0, 0.0, eixo_z, eixo_w))
+    scenario.add_vehicle(vehicle, pos=POSICAO_LARGADA, rot_quat=ROT_QUAT)
 
     print("📂 Carregando mapa...")
     scenario.make(bng)
@@ -40,4 +41,4 @@ def configurar_cenario(bng):
     vehicle.ai.set_mode('disabled') # Desativa a IA para controle manual do veículo
     vehicle.set_shift_mode('realistic_manual_auto_clutch') # Define o câmbio como manual, mas o próprio jogo é quem controla o acionamento da embreagem
 
-    return scenario, vehicle
+    return scenario, vehicle, ROT_QUAT
