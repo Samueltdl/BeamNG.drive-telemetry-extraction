@@ -19,7 +19,7 @@ def conectar_beamng():
 def configurar_cenario(bng):
     print("\n🛣️ Criando o cenário e veículo...")
     scenario = Scenario('west_coast_usa', 'arrancada')
-    vehicle = Vehicle('carro_teste', model='etki')
+    vehicle = Vehicle('carro_teste', model='etki', part_config='vehicles/etki/drift.pc')
 
     # Calcula Quaternion para posição e rotação do veículo com base no ângulo de largada
     eixo_z = math.sin(math.radians(ANGULO_GRAUS) / 2)
