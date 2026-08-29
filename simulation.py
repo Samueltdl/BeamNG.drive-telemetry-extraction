@@ -1,7 +1,7 @@
 import math
 from beamngpy import BeamNGpy, Scenario, Vehicle
 from beamngpy.sensors import Electrics, Damage
-from config import POSICAO_LARGADA, ANGULO_GRAUS
+from config import POSICAO_LARGADA, ANGULO_GRAUS, VEICULO_MODELO, VEICULO_CONFIG
 
 # Conecta ao BeamNGpy, tentando se conectar a uma instância já aberta ou iniciando uma nova
 def conectar_beamng():
@@ -19,7 +19,7 @@ def conectar_beamng():
 def configurar_cenario(bng):
     print("\n🛣️ Criando o cenário e veículo...")
     scenario = Scenario('west_coast_usa', 'arrancada')
-    vehicle = Vehicle('carro_teste', model='etki', part_config='vehicles/etki/drift.pc')
+    vehicle = Vehicle('carro_teste', model=VEICULO_MODELO, part_config=VEICULO_CONFIG)
 
     # Calcula Quaternion para posição e rotação do veículo com base no ângulo de largada
     eixo_z = math.sin(math.radians(ANGULO_GRAUS) / 2)
