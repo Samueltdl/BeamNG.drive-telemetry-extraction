@@ -3,7 +3,6 @@ POSICAO_LARGADA = (-190.429, -158.714, 119.543) # Posição de largada do carro 
 ANGULO_GRAUS = -126.534 # Ângulo de largada do carro (em graus, sentido anti-horário)
 
 # Configurações da Puxada
-NUM_PUXADAS = 3 # Número de puxadas por sessão
 MAX_STEPS = 1500  # Limite de passos por puxada (aprox. 1 minuto a 25Hz)
 DISTANCIA_ALVO_METROS = 201 # Distância alvo em metros
 

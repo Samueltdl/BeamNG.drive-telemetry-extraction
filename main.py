@@ -8,16 +8,19 @@ def main():
     bng = conectar_beamng()
     scenario, vehicle, ROT_QUAT = configurar_cenario(bng)
 
+    current_pull = 1 # Contador para o número de puxadas
+    broken_engine = False # Booleano para identificar quando o motor quebrou e interromper o loop de puxadas
+
     # 2. LOOP DE PUXADAS
-    for puxada_atual in range(1, config.NUM_PUXADAS + 1):
-        nome_arquivo = f'telemetria_puxada_{puxada_atual}.csv'
+    while not broken_engine:
+        nome_arquivo = f'telemetria_puxada_{current_pull}.csv'
         
         print(f"\n==========================================")
-        print(f"🏁 INICIANDO PUXADA {puxada_atual} DE {config.NUM_PUXADAS}")
+        print(f"🏁 INICIANDO PUXADA {current_pull}")
         print(f"==========================================")
 
         # Se não for a primeira puxada, reseta a física e o cenário
-        if puxada_atual > 1:
+        if current_pull > 1:
             print("⏪ Teletransportando o carro para a largada (MANTENDO CONDIÇÕES FÍSICAS)...")
             # Teletranspotando o veículo de volta para a largada, porém mantendo as condições físicas e de desgaste provocadas pela puxada
             vehicle.teleport(pos=config.POSICAO_LARGADA, rot_quat=ROT_QUAT, reset=False)
@@ -33,7 +36,7 @@ def main():
             estado_corrida = 'acelerando' # 'acelerando' ou 'freando'
             odometer_inicial = None # Será definido na primeira iteração do loop
 
-            # Arranca, vira o volante reto (0.0) e engata a 1ª marcha real (marcha 2 no BeamNG.drive)
+            # Arranca e vira o volante reto (0.0)
             vehicle.control(throttle=1.0, steering=0.0, brake=0.0)
 
             for step in range(config.MAX_STEPS): # Roda o número de puxadas definidas no arquivo config.py
@@ -48,10 +51,12 @@ def main():
                 vel_atual = (e.get('wheelspeed', 0) or 0) * 3.6
                 motor_ligado = e.get('engineRunning', True)
 
+                # Condição para monitorar se o motor quebrou
                 if not motor_ligado:
-                    print(f"   💥 FALHA CATASTRÓFICA DETECTADA! O motor quebrou na {puxada_atual}ª puxada.")
+                    print(f"   💥 FALHA CATASTRÓFICA DETECTADA! O motor quebrou na {current_pull}ª puxada.")
                     print(f"   🛑 Encerrando todos os testes imediatamente.")
                     vehicle.control(throttle=0.0, brake=1.0) # Pisa no freio por segurança
+                    broken_engine = True # Altera o valor do booleano encerrando o loop
                     break # Quebra o loop da puxada atual (o loop mestre também precisa ser ajustado para parar)
 
                 # Registra a posição zero na largada
@@ -60,8 +65,7 @@ def main():
 
                 distancia_percorrida = odometer_atual - odometer_inicial # Calcula quantos metros o carro já percorreu
                 
-                # A lógica de troca de marchas e frenagem é baseada no estado atual da corrida
-                # Essa lógica de troca de machas não está funcionando bem, precisa ser arrumada mais adiante
+                # A lógica de frenagem é baseada no estado atual da corrida
                 if estado_corrida == 'acelerando':
 
                     # Se o carro chegou na distância percorrida alvo, aciona os freios
@@ -73,7 +77,7 @@ def main():
                 elif estado_corrida == 'freando':
                     if vel_atual < 1.0:
                         vehicle.control(throttle=0.0, brake=0.0)
-                        print(f"   ✅ Carro parado. Encerrando coleta {puxada_atual}.")
+                        print(f"   ✅ Carro parado. Encerrando coleta {current_pull}.")
                         break 
                 
                 # --- GRAVAÇÃO DA TELEMETRIA ---
@@ -81,6 +85,8 @@ def main():
                 linha = extrair_linha(tempo_segundos, e, d)
                 linha = arredondar_linha(linha)
                 writer.writerow(linha)
+
+        current_pull += 1 # Incrementa o contador de puxadas, caso o motor ainda não tenha quebrado
 
     print("\n🎉 AUTOMATIZAÇÃO CONCLUÍDA! Todos os CSVs foram gerados.\n")
 
