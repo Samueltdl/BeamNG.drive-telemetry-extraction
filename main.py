@@ -21,7 +21,7 @@ def main():
     bng = conectar_beamng()
     scenario, vehicle, ROT_QUAT = configurar_cenario(bng)
 
-    directory_name = f"dataset_{vehicle.model}"
+    directory_name = f"dataset_{config.VEICULO_MODELO}"
     os.makedirs(directory_name, exist_ok=True)
     print(f"📂 Diretório de salvamento configurado: ./{directory_name}/")
 
