@@ -3,6 +3,19 @@ from simulation import conectar_beamng, configurar_cenario
 from telemetry import extrair_linha, arredondar_linha
 import config
 
+# Função de reabastecimento do veículo
+def reload_fuel (vehicle):
+    # Procura o tanque de combustível do carro e seta o volume para 15 Litros exatos
+    # através de um comando LUA enviado enviado para o simulador
+    vehicle.queue_lua_command("""
+        for k, tank in pairs(energyStorage.getStorages()) do 
+            if tank.type == 'fuelTank' then 
+                tank:setRemainingVolume(15) 
+            end 
+        end
+        """)
+
+# Função principal
 def main():
     # 1. SETUP INICIAL
     bng = conectar_beamng()
@@ -10,6 +23,10 @@ def main():
 
     current_pull = 1 # Contador para o número de puxadas
     broken_engine = False # Booleano para identificar quando o motor quebrou e interromper o loop de puxadas
+
+    # Ajustando o volume do tanque antes da primera puxada
+    reload_fuel(vehicle)
+    print("   ⛽ Ajustando volume de combustível no tanque para a primeira puxada (15 litros).")
 
     # 2. LOOP DE PUXADAS
     while not broken_engine:
@@ -24,6 +41,10 @@ def main():
             print("⏪ Teletransportando o carro para a largada (MANTENDO CONDIÇÕES FÍSICAS)...")
             # Teletranspotando o veículo de volta para a largada, porém mantendo as condições físicas e de desgaste provocadas pela puxada
             vehicle.teleport(pos=config.POSICAO_LARGADA, rot_quat=ROT_QUAT, reset=False)
+
+            reload_fuel(vehicle) # Reabastecendo o veículo
+            print("   ⛽ Reabastecimento rápido concluído (15 Litros).")
+
             time.sleep(2) # Pausa para a suspensão do carro assentar no chão
             
         print("🔥 LARGADA! Acelerador em 100%...")
