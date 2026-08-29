@@ -1,4 +1,4 @@
-import csv, time
+import csv, time, os
 from simulation import conectar_beamng, configurar_cenario
 from telemetry import extrair_linha, arredondar_linha
 import config
@@ -21,6 +21,10 @@ def main():
     bng = conectar_beamng()
     scenario, vehicle, ROT_QUAT = configurar_cenario(bng)
 
+    directory_name = f"dataset_{vehicle.model}"
+    os.makedirs(directory_name, exist_ok=True)
+    print(f"📂 Diretório de salvamento configurado: ./{directory_name}/")
+
     current_pull = 1 # Contador para o número de puxadas
     broken_engine = False # Booleano para identificar quando o motor quebrou e interromper o loop de puxadas
 
@@ -31,6 +35,7 @@ def main():
     # 2. LOOP DE PUXADAS
     while not broken_engine:
         nome_arquivo = f'telemetria_puxada_{current_pull}.csv'
+        path = os.path.join(directory_name, nome_arquivo)
         
         print(f"\n==========================================")
         print(f"🏁 INICIANDO PUXADA {current_pull}")
@@ -50,7 +55,7 @@ def main():
         print("🔥 LARGADA! Acelerador em 100%...")
 
         # Inicia a gravação
-        with open(nome_arquivo, 'w', newline='') as f:
+        with open(path, 'w', newline='') as f:
             writer = csv.DictWriter(f, fieldnames=config.COLUNAS)
             writer.writeheader()
             
