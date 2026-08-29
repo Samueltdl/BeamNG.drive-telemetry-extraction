@@ -1,7 +1,7 @@
 # Coordenadas de Spawn
 POSICAO_LARGADA = (-190.429, -158.714, 119.543) # Posição de largada do carro (x, y, z)
-ANGULO_GRAUS = -126.534 # Ângulo de largada do carro (em graus, sentido anti-horário)
-
+#ANGULO_GRAUS = -126.534 # Ângulo de largada do carro (em graus, sentido anti-horário)
+ANGULO_GRAUS = -127.200
 # Configurações da Puxada
 MAX_STEPS = 1500  # Limite de passos por puxada (aprox. 1 minuto a 25Hz)
 DISTANCIA_ALVO_METROS = 201 # Distância alvo em metros
@@ -10,7 +10,7 @@ DISTANCIA_ALVO_METROS = 201 # Distância alvo em metros
 COLUNAS = [
     'tempo',
     # Térmico / lubrificação
-    'rpm', 'water_temperature', 'oil_temperature', 'oil', 'lowpressure',
+    'rpm', 'radiator_fan_spin', 'water_temperature', 'oil_temperature', 'oil', 'lowpressure',
     'engine_load', 'exhaust_flow', 'check_engine',
     # Turbo
     'turboBoost', 'turboBoostMax', 'turboRPM', 'turboSpin', 'turboRpmRatio',
@@ -26,12 +26,13 @@ COLUNAS = [
     'ignition', 'ignitionLevel', 'engineRunning', 'running',
     'maxrpm', 'idlerpm',
     # Dano (referência de evento, não é degradação progressiva)
-    'damage',
+    'damage_mainEngine', 'damage_radiator', 'damage_oilpan', 'damage_turbo',
 ]
 
 # Quantas casas decimais cada coluna deve ter
 PRECISAO = {
-    'rpm': 0,                    # inteiro é suficiente
+    'rpm': 0,                   # inteiro é suficiente
+    'radiator_fan_spin': 3,
     'water_temperature': 1,      # 1 casa já é mais que suficiente
     'oil_temperature': 1,
     'oil': 3,
@@ -49,6 +50,7 @@ PRECISAO = {
     'lockupClutchRatio': 3,
     'clutch_input': 3,
     'driveshaft': 2,
+    'gear': 1,
     'gear_index': 0,
     'gearModeIndex': 0,
     'is_shifting': None,
@@ -67,5 +69,8 @@ PRECISAO = {
     'ignitionLevel': 0,
     'maxrpm': 0,
     'idlerpm': 0,
-    'damage': 1,
+    'damage_mainEngine': 3,
+    'damage_radiator': 3,
+    'damage_oilpan': 3,
+    'damage_turbo': 3,
 }
