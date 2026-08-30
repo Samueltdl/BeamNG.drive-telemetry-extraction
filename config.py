@@ -6,7 +6,7 @@ VEICULO_CONFIG = 'vehicles/covet/covetderuatudokida295406.pc'
 POSICAO_LARGADA = (-190.429, -158.714, 119.543) # Posição de largada do carro (x, y, z)
 
 #ANGULO_GRAUS = -126.534 # Ângulo de largada do carro (em graus, sentido anti-horário)
-ANGULO_GRAUS = -127.200
+ANGULO_GRAUS = -128
 
 # Configurações da Puxada
 MAX_STEPS = 1500  # Limite de passos por puxada (aprox. 1 minuto a 25Hz)
