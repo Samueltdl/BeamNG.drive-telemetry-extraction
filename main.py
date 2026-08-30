@@ -72,6 +72,13 @@ def main():
                 e = vehicle.sensors['electrics']
                 d = vehicle.sensors['damage']
 
+                # --- GRAVAÇÃO DA TELEMETRIA ---
+                tempo_segundos = round(step * 0.05, 3) # Transforma o step (tick) em segundos (assumindo ~0.05s (20Hz) por step no bng.step(1))
+                linha = extrair_linha(tempo_segundos, e, d)
+                linha = arredondar_linha(linha)
+                writer.writerow(linha)
+
+                # VERIFICAÇÃO DAS VARIÁVEIS
                 odometer_atual = e.get('odometer', 0) or 0
                 rpm_atual = e.get('rpm', 0) or 0
                 vel_atual = (e.get('wheelspeed', 0) or 0) * 3.6
@@ -106,11 +113,7 @@ def main():
                         print(f"   ✅ Carro parado. Encerrando coleta {current_pull}.")
                         break 
                 
-                # --- GRAVAÇÃO DA TELEMETRIA ---
-                tempo_segundos = round(step * 0.05, 3) # Transforma o step (tick) em segundos (assumindo ~0.05s (20Hz) por step no bng.step(1))
-                linha = extrair_linha(tempo_segundos, e, d)
-                linha = arredondar_linha(linha)
-                writer.writerow(linha)
+
 
         current_pull += 1 # Incrementa o contador de puxadas, caso o motor ainda não tenha quebrado
 
