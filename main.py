@@ -67,6 +67,19 @@ def main():
 
             for step in range(config.MAX_STEPS): # Roda o número de puxadas definidas no arquivo config.py
                 bng.step(1) # Avança a simulação em 1 passo (aprox. 0.05s a 20Hz)
+
+                # Comando lua para acessar diretamente variáveis que não estão disponibilizadas na BeamNgpy
+                comando_lua = """
+                if powertrain.getDevice("mainEngine") then
+                    local thermals = powertrain.getDevice("mainEngine").thermals
+                    electrics.values.exhaustTemperature = thermals.exhaustTemperature or 0
+                    electrics.values.engineBlockTemperature = thermals.engineBlockTemperature or 0
+                    electrics.values.oilLubricationCoef = thermals.oilLubricationCoef or 1
+                    electrics.values.oilStarvingZ = thermals.oilStarvingSevernessZ or 0
+                end
+                """
+                vehicle.queue_lua_command(comando_lua)
+
                 vehicle.sensors.poll() # Atualiza os dados dos sensores do veículo
                 
                 e = vehicle.sensors['electrics']
@@ -111,6 +124,7 @@ def main():
                     if vel_atual < 1.0:
                         vehicle.control(throttle=0.0, brake=0.0)
                         print(f"   ✅ Carro parado. Encerrando coleta {current_pull}.")
+                        time.sleep(1)
                         break 
                 
 

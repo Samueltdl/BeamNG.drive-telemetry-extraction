@@ -1,6 +1,9 @@
 # Configurações do Veículo de Teste
 VEICULO_MODELO = 'covet' 
-VEICULO_CONFIG = 'vehicles/covet/covetderuatudokida295406.pc'
+VEICULO_CONFIG = 'vehicles/covet/covetquebraporestressetermico466095.pc'
+# 'vehicles/covet/covetderuatudokida295406.pc'
+# 'vehicles/covet/covetquebraporestressetermico466095.pc'
+# 'vehicles/covet/covetquebraporexcessoderotacao720315.pc'
 
 # Coordenadas de Spawn
 POSICAO_LARGADA = (-190.429, -158.714, 119.543) # Posição de largada do carro (x, y, z)
@@ -16,8 +19,8 @@ DISTANCIA_ALVO_METROS = 201 # Distância alvo em metros
 COLUNAS = [
     'tempo',
     # Térmico / lubrificação
-    'rpm', 'radiator_fan_spin', 'water_temperature', 'oil_temperature', 'oil', 'lowpressure',
-    'engine_load', 'exhaust_flow', 'check_engine',
+    'rpm', 'radiator_fan_spin', 'water_temperature', 'oil_temperature', 'oil',
+    'engine_load', 'exhaust_flow', 'check_engine', 'exhaustTemperature', 'engineBlockTemperature', 'oilLubricationCoef', 'oilStarvingSevernessZ',
     # Turbo
     'turboBoost', 'turboBoostMax', 'turboRPM', 'turboSpin', 'turboRpmRatio',
     # Embreagem / transmissão
@@ -40,9 +43,12 @@ PRECISAO = {
     'rpm': 0,                   # inteiro é suficiente
     'radiator_fan_spin': 3,
     'water_temperature': 1,      # 1 casa já é mais que suficiente
+    'exhaustTemperature': 1,
+    'engineBlockTemperature': 1,
+    'oilLubricationCoef': 3,
+    'oilStarvingSevernessZ': 3,
     'oil_temperature': 1,
-    'oil': 3,
-    'lowpressure': 0,            # é booleano (0/1)
+    'oil': 0,                   # É booleano (0 ou 1)
     'engine_load': 3,
     'exhaust_flow': 3,
     'check_engine': None,        # booleano, não arredonda
