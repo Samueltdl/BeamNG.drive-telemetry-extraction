@@ -32,6 +32,8 @@ def main():
     reload_fuel(vehicle)
     print("   ⛽ Ajustando volume de combustível no tanque para a primeira puxada (15 litros).")
 
+    time.sleep(2) # Pausa antes da primeira puxada para garantir que o veículo e o cenário estejam totalmente carregados
+
     # 2. LOOP DE PUXADAS
     while not broken_engine:
         nome_arquivo = f'telemetria_puxada_{current_pull}.csv'
