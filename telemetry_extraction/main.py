@@ -119,7 +119,7 @@ def main():
                     # Se o carro chegou na distância percorrida alvo, aciona os freios
                     if distancia_percorrida >= config.DISTANCIA_ALVO_METROS:
                         print(f"   🛑 Fim da pista! {distancia_percorrida}m percorridos. Acionando freios... (Vel: {vel_atual:.0f} km/h)")
-                        vehicle.control(throttle=0.0, brake=1.0)
+                        vehicle.control(throttle=0.0, brake=0.25)
                         estado_corrida = 'freando'
                 
                 elif estado_corrida == 'freando':

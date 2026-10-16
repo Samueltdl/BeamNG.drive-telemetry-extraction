@@ -1,9 +1,12 @@
 # Configurações do Veículo de Teste
-VEICULO_MODELO = 'covet' 
-VEICULO_CONFIG = 'vehicles/covet/covetquebraporestressetermico466095.pc'
-# 'vehicles/covet/covetderuatudokida295406.pc'
+VEICULO_MODELO = 'barstow' 
+VEICULO_CONFIG = 'vehicles/barstow/gavrilbarstowquebraporestressetermico089589.pc'
 # 'vehicles/covet/covetquebraporestressetermico466095.pc'
 # 'vehicles/covet/covetquebraporexcessoderotacao720315.pc'
+
+# ============================================
+# 'vehicles/barstow/gavrilbarstowquebraporexcessodetorque174534.pc'
+# 'vehicles/barstow/gavrilbarstowquebraporestressetermico089589.pc'
 
 # Coordenadas de Spawn
 POSICAO_LARGADA = (-190.429, -158.714, 119.543) # Posição de largada do carro (x, y, z)
@@ -20,7 +23,7 @@ COLUNAS = [
     'tempo',
     # Térmico / lubrificação
     'rpm', 'radiator_fan_spin', 'water_temperature', 'oil_temperature', 'oil',
-    'engine_load', 'exhaust_flow', 'check_engine', 'exhaustTemperature', 'engineBlockTemperature', 'oilLubricationCoef', 'oilStarvingSevernessZ',
+    'engine_load', 'exhaust_flow', 'check_engine', 'exhaustTemperature', 'engineBlockTemperature',
     # Turbo
     'turboBoost', 'turboBoostMax', 'turboRPM', 'turboSpin', 'turboRpmRatio',
     # Embreagem / transmissão
@@ -45,8 +48,6 @@ PRECISAO = {
     'water_temperature': 1,      # 1 casa já é mais que suficiente
     'exhaustTemperature': 1,
     'engineBlockTemperature': 1,
-    'oilLubricationCoef': 3,
-    'oilStarvingSevernessZ': 3,
     'oil_temperature': 1,
     'oil': 0,                   # É booleano (0 ou 1)
     'engine_load': 3,
