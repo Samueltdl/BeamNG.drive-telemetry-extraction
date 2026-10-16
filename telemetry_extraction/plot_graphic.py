@@ -1,8 +1,16 @@
-import pandas as pd
+from pathlib import Path
+
 import matplotlib.pyplot as plt
+import pandas as pd
 
 # 1. Carregar os dados
-df = pd.read_csv('dataset_covet_quebra_por_temperatura/telemetria_puxada_41.csv')
+caminho_csv = (
+    Path(__file__).resolve().parents[1]
+    / 'data'
+    / 'dataset_covet_quebra_por_temperatura'
+    / 'telemetria_puxada_41.csv'
+)
+df = pd.read_csv(caminho_csv)
 
 # 2. Configuração geral do visual do gráfico
 plt.style.use('seaborn-v0_8-darkgrid')
