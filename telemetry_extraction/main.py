@@ -52,7 +52,7 @@ def main():
             reload_fuel(vehicle) # Reabastecendo o veículo
             print("   ⛽ Reabastecimento rápido concluído (15 Litros).")
 
-            time.sleep(2) # Pausa para a suspensão do carro assentar no chão
+            time.sleep(1.5) # Pausa para a suspensão do carro assentar no chão
             
         print("🔥 LARGADA! Acelerador em 100%...")
 
@@ -119,7 +119,7 @@ def main():
                     # Se o carro chegou na distância percorrida alvo, aciona os freios
                     if distancia_percorrida >= config.DISTANCIA_ALVO_METROS:
                         print(f"   🛑 Fim da pista! {distancia_percorrida}m percorridos. Acionando freios... (Vel: {vel_atual:.0f} km/h)")
-                        vehicle.control(throttle=0.0, brake=0.25)
+                        vehicle.control(throttle=0.0, brake=0.50)
                         estado_corrida = 'freando'
                 
                 elif estado_corrida == 'freando':
