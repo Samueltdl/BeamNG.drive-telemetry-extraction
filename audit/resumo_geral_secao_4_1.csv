@@ -1,0 +1,9 @@
+cenario_id,veiculo,arquitetura,tracao,protocolo,total_passadas,k_quebra,k_ecu_check_engine,amostras_brutas_20hz,amostras_wot,pct_wot,janelas_validas_w20,water_p1_max,water_final_max,oil_p1_max,oil_final_max,turbo_boost_max_global,fuel_ini_min,fuel_ini_max,alertas_sensores
+covet_termico,Ibishu Covet,4 cil. Linha Transv.,FWD,Degradação Térmica,40,40,,16444,11776,71.6,11015,90.1,130.0,90.7,176.0,9.82,15.0,15.0,OK
+covet_torque,Ibishu Covet,4 cil. Linha Transv.,FWD,Excesso de Torque,4,4,4.0,969,679,70.1,602,90.8,95.3,87.1,98.5,19.44,15.0,15.0,OK
+etki_termico,ETK I-Series,6 cil. Linha Long.,RWD,Degradação Térmica,72,72,,30581,21505,70.3,20136,90.7,130.0,89.3,230.2,16.04,15.0,15.0,OK
+etki_torque,ETK I-Series,6 cil. Linha Long.,RWD,Excesso de Torque,4,4,4.0,1408,963,68.4,886,90.9,100.2,89.3,103.7,18.93,15.0,15.0,OK
+bolide_termico,Civetta Bolide,V8 Central,RWD,Degradação Térmica,40,40,40.0,14670,7714,52.6,6953,94.2,130.0,90.9,146.4,12.68,30.0,30.0,OK
+bolide_torque,Civetta Bolide,V8 Central,RWD,Excesso de Torque,5,5,5.0,1610,884,54.9,788,92.9,102.8,90.8,111.4,13.1,30.0,30.0,OK
+sunburst_termico,Hirochi Sunburst,Boxer 4 cil.,AWD,Degradação Térmica,44,44,,15492,10419,67.3,9583,90.2,130.0,88.4,218.4,6.8,15.0,15.0,OK
+sunburst_torque,Hirochi Sunburst,Boxer 4 cil.,AWD,Excesso de Torque,12,12,12.0,3774,2426,64.3,2197,90.4,110.1,88.7,116.0,8.18,15.0,15.0,OK

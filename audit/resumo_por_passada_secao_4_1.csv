@@ -1,0 +1,222 @@
+cenario_id,veiculo,protocolo,numero_passada,amostras_brutas,amostras_wot,janelas_validas,tempo_max_s,water_temp_max,oil_temp_max,block_temp_max,exhaust_temp_max,turbo_boost_max,engine_load_mean_wot,rpm_max,fuel_volume_inicial,check_engine,motor_quebrou
+covet_termico,Ibishu Covet,Degradação Térmica,1,381,250,231,19.0,90.1,90.7,87.6,241.8,9.73,0.994188,6818.0,15.0,False,False
+covet_termico,Ibishu Covet,Degradação Térmica,2,386,254,235,19.25,94.0,98.2,92.4,334.6,9.73,0.9978070866141732,6818.0,15.0,False,False
+covet_termico,Ibishu Covet,Degradação Térmica,3,393,261,242,19.6,97.1,102.8,95.6,349.8,9.74,0.9923371647509579,6815.0,15.0,False,False
+covet_termico,Ibishu Covet,Degradação Térmica,4,394,263,244,19.65,100.2,106.4,98.7,354.0,9.74,0.9942471482889732,6802.0,15.0,False,False
+covet_termico,Ibishu Covet,Degradação Térmica,5,394,262,243,19.65,103.0,109.4,101.6,354.5,9.73,0.9974656488549619,6823.0,15.0,False,False
+covet_termico,Ibishu Covet,Degradação Térmica,6,395,263,244,19.7,105.6,112.2,104.3,354.7,9.74,0.9958593155893536,6826.0,15.0,False,False
+covet_termico,Ibishu Covet,Degradação Térmica,7,395,263,244,19.7,108.1,114.7,106.8,354.6,9.74,0.9923954372623575,6801.0,15.0,False,False
+covet_termico,Ibishu Covet,Degradação Térmica,8,395,263,244,19.7,110.4,117.0,109.2,354.5,9.75,0.9963155893536122,6811.0,15.0,False,False
+covet_termico,Ibishu Covet,Degradação Térmica,9,395,262,243,19.7,112.5,119.2,111.4,354.3,9.75,0.9961870229007632,6823.0,15.0,False,False
+covet_termico,Ibishu Covet,Degradação Térmica,10,395,262,243,19.7,114.6,121.2,113.4,354.4,9.75,0.9955916030534352,6812.0,15.0,False,False
+covet_termico,Ibishu Covet,Degradação Térmica,11,395,262,243,19.7,116.4,123.1,115.4,354.6,9.74,0.9977709923664122,6840.0,15.0,False,False
+covet_termico,Ibishu Covet,Degradação Térmica,12,396,262,243,19.75,118.2,124.9,117.1,354.3,9.74,0.995851145038168,6817.0,15.0,False,False
+covet_termico,Ibishu Covet,Degradação Térmica,13,390,265,246,19.45,118.6,126.3,118.2,342.9,9.74,0.9975056603773584,6805.0,15.0,False,False
+covet_termico,Ibishu Covet,Degradação Térmica,14,415,293,274,20.7,119.0,127.1,118.7,333.5,9.77,0.9979726962457338,6807.0,15.0,False,False
+covet_termico,Ibishu Covet,Degradação Térmica,15,414,293,274,20.65,119.5,127.7,119.2,332.4,9.77,0.9963003412969283,6828.0,15.0,False,False
+covet_termico,Ibishu Covet,Degradação Térmica,16,415,294,275,20.7,120.0,128.3,119.7,332.5,9.77,0.996295918367347,6808.0,15.0,False,False
+covet_termico,Ibishu Covet,Degradação Térmica,17,413,293,274,20.6,120.4,128.8,120.2,332.3,9.77,0.9931740614334471,6812.0,15.0,False,False
+covet_termico,Ibishu Covet,Degradação Térmica,18,415,293,274,20.7,120.9,129.3,120.6,332.3,9.76,0.9960716723549488,6824.0,15.0,False,False
+covet_termico,Ibishu Covet,Degradação Térmica,19,414,294,275,20.65,121.4,129.8,121.1,332.3,9.77,0.9948537414965986,6807.0,15.0,False,False
+covet_termico,Ibishu Covet,Degradação Térmica,20,414,293,274,20.65,122.0,130.4,121.7,332.3,9.77,0.996307167235495,6813.0,15.0,False,False
+covet_termico,Ibishu Covet,Degradação Térmica,21,414,292,273,20.65,122.7,131.1,122.3,332.3,9.76,0.9991746575342466,6826.0,15.0,False,False
+covet_termico,Ibishu Covet,Degradação Térmica,22,415,294,275,20.7,123.5,131.9,123.1,332.3,9.77,0.9980340136054423,6812.0,15.0,False,False
+covet_termico,Ibishu Covet,Degradação Térmica,23,415,293,274,20.7,124.5,132.9,124.1,332.4,9.77,0.9992252559726963,6791.0,15.0,False,False
+covet_termico,Ibishu Covet,Degradação Térmica,24,415,295,276,20.7,125.7,134.2,125.2,332.3,9.77,0.9949423728813559,6806.0,15.0,False,False
+covet_termico,Ibishu Covet,Degradação Térmica,25,415,294,275,20.7,127.0,135.7,126.4,332.3,9.77,0.9949659863945578,6809.0,15.0,False,False
+covet_termico,Ibishu Covet,Degradação Térmica,26,417,296,277,20.8,128.4,137.6,127.8,332.5,9.76,0.9963547297297297,6841.0,15.0,False,False
+covet_termico,Ibishu Covet,Degradação Térmica,27,416,295,276,20.75,129.9,139.8,129.3,332.4,9.76,0.996077966101695,6800.0,15.0,False,False
+covet_termico,Ibishu Covet,Degradação Térmica,28,415,294,275,20.7,130.0,142.0,130.3,332.2,9.76,0.9978707482993198,6819.0,15.0,False,False
+covet_termico,Ibishu Covet,Degradação Térmica,29,416,296,277,20.75,130.0,143.9,130.7,332.2,9.77,0.9967195945945946,6811.0,15.0,False,False
+covet_termico,Ibishu Covet,Degradação Térmica,30,416,298,279,20.75,130.0,145.8,130.8,332.3,9.78,0.9950939597315437,6792.0,15.0,False,False
+covet_termico,Ibishu Covet,Degradação Térmica,31,418,300,281,20.85,130.0,148.7,131.0,332.2,9.77,0.9980166666666666,6826.0,15.0,False,False
+covet_termico,Ibishu Covet,Degradação Térmica,32,417,300,281,20.8,130.0,153.0,131.2,332.1,9.77,0.9962733333333333,6786.0,15.0,False,False
+covet_termico,Ibishu Covet,Degradação Térmica,33,420,306,287,20.95,130.0,159.9,131.3,331.8,9.78,0.9952450980392158,6805.0,15.0,False,False
+covet_termico,Ibishu Covet,Degradação Térmica,34,429,316,297,21.4,130.0,174.1,131.6,331.6,9.78,0.9987436708860759,6813.0,15.0,False,False
+covet_termico,Ibishu Covet,Degradação Térmica,35,438,332,313,21.85,130.0,188.8,132.0,331.0,9.79,0.9957710843373494,6803.0,15.0,False,False
+covet_termico,Ibishu Covet,Degradação Térmica,36,454,352,333,22.65,130.0,204.3,132.3,330.6,9.8,0.9971590909090909,6803.0,15.0,False,False
+covet_termico,Ibishu Covet,Degradação Térmica,37,478,379,360,23.85,130.0,220.7,132.8,329.9,9.81,0.9947229551451188,6812.0,15.0,False,False
+covet_termico,Ibishu Covet,Degradação Térmica,38,517,420,401,25.8,130.0,238.6,133.2,328.4,9.82,0.9976190476190476,6820.0,15.0,False,False
+covet_termico,Ibishu Covet,Degradação Térmica,39,691,655,636,34.5,130.0,283.0,134.7,320.5,9.8,0.9251908396946565,6823.0,15.0,False,False
+covet_termico,Ibishu Covet,Degradação Térmica,40,24,24,4,1.15,130.0,176.0,134.0,292.7,0.0,0.9583333333333334,1452.0,15.0,False,True
+covet_torque,Ibishu Covet,Excesso de Torque,1,224,139,120,11.15,90.8,87.1,88.6,303.8,19.44,0.9986258992805755,8260.0,15.0,False,False
+covet_torque,Ibishu Covet,Excesso de Torque,2,297,206,187,14.8,94.4,93.8,93.0,399.6,19.39,0.998378640776699,8289.0,15.0,False,False
+covet_torque,Ibishu Covet,Excesso de Torque,3,296,199,180,14.75,96.2,97.6,94.9,408.3,19.43,0.9937989949748743,8275.0,15.0,False,False
+covet_torque,Ibishu Covet,Excesso de Torque,4,152,135,115,7.55,95.3,98.5,94.3,362.4,19.43,0.9850666666666668,8286.0,15.0,True,True
+etki_termico,ETK I-Series,Degradação Térmica,1,400,257,238,19.95,90.7,89.3,88.1,268.4,16.0,0.9922178988326849,6420.0,15.0,False,False
+etki_termico,ETK I-Series,Degradação Térmica,2,389,256,237,19.4,94.3,96.4,92.8,369.1,16.01,0.99566015625,6415.0,15.0,False,False
+etki_termico,ETK I-Series,Degradação Térmica,3,387,254,235,19.3,97.1,101.1,95.7,384.5,16.04,0.9941732283464566,6402.0,15.0,False,False
+etki_termico,ETK I-Series,Degradação Térmica,4,390,250,231,19.45,99.5,104.4,98.3,386.0,16.04,0.9940119999999999,6426.0,15.0,False,False
+etki_termico,ETK I-Series,Degradação Térmica,5,387,250,231,19.3,101.9,107.2,100.7,385.9,16.01,0.9940760000000001,6421.0,15.0,False,False
+etki_termico,ETK I-Series,Degradação Térmica,6,384,249,230,19.15,103.9,109.5,102.8,385.9,16.03,0.9990240963855422,6428.0,15.0,False,False
+etki_termico,ETK I-Series,Degradação Térmica,7,388,251,232,19.35,105.8,111.5,104.8,386.2,16.0,0.9940278884462151,6414.0,15.0,False,False
+etki_termico,ETK I-Series,Degradação Térmica,8,389,250,231,19.4,107.5,113.4,106.6,386.2,16.03,0.997488,6414.0,15.0,False,False
+etki_termico,ETK I-Series,Degradação Térmica,9,388,256,237,19.35,109.1,115.1,108.2,385.9,16.01,0.9961796875,6414.0,15.0,False,False
+etki_termico,ETK I-Series,Degradação Térmica,10,388,255,236,19.35,110.6,116.6,109.7,386.0,16.03,0.9921568627450981,6427.0,15.0,False,False
+etki_termico,ETK I-Series,Degradação Térmica,11,390,249,230,19.45,111.9,118.0,111.1,386.1,16.03,0.9954979919678715,6428.0,15.0,False,False
+etki_termico,ETK I-Series,Degradação Térmica,12,388,250,231,19.35,113.1,119.3,112.4,386.1,16.04,0.992,6430.0,15.0,False,False
+etki_termico,ETK I-Series,Degradação Térmica,13,388,250,231,19.35,114.2,120.5,113.5,386.0,16.04,0.992,6427.0,15.0,False,False
+etki_termico,ETK I-Series,Degradação Térmica,14,389,251,232,19.4,115.2,121.6,114.5,386.2,16.04,0.9920318725099602,6430.0,15.0,False,False
+etki_termico,ETK I-Series,Degradação Térmica,15,385,251,232,19.2,116.1,122.6,115.5,386.3,16.03,0.9990557768924302,6428.0,15.0,False,False
+etki_termico,ETK I-Series,Degradação Térmica,16,371,246,227,18.5,116.9,123.4,116.3,386.0,15.99,0.9955934959349594,6412.0,15.0,False,False
+etki_termico,ETK I-Series,Degradação Térmica,17,384,250,231,19.15,117.7,124.3,117.1,386.2,16.03,0.9940840000000001,6406.0,15.0,False,False
+etki_termico,ETK I-Series,Degradação Térmica,18,389,250,231,19.4,118.5,125.0,117.9,386.1,16.03,0.992,6416.0,15.0,False,False
+etki_termico,ETK I-Series,Degradação Térmica,19,390,251,232,19.45,119.1,125.7,118.5,386.1,15.99,0.9956215139442232,6420.0,15.0,False,False
+etki_termico,ETK I-Series,Degradação Térmica,20,388,251,232,19.35,119.7,126.3,119.1,385.9,16.04,0.9979362549800797,6422.0,15.0,False,False
+etki_termico,ETK I-Series,Degradação Térmica,21,390,252,233,19.45,120.2,126.9,119.7,386.1,16.03,0.9955912698412699,6438.0,15.0,False,False
+etki_termico,ETK I-Series,Degradação Térmica,22,390,255,236,19.45,120.8,127.4,120.2,386.1,16.04,0.9955999999999999,6421.0,15.0,False,False
+etki_termico,ETK I-Series,Degradação Térmica,23,387,255,236,19.3,121.3,127.9,120.7,386.0,16.01,0.9956509803921568,6425.0,15.0,False,False
+etki_termico,ETK I-Series,Degradação Térmica,24,389,249,230,19.4,121.9,128.5,121.3,386.1,16.04,0.99614859437751,6411.0,15.0,False,False
+etki_termico,ETK I-Series,Degradação Térmica,25,388,253,234,19.35,122.4,129.0,121.9,386.0,16.03,0.9920948616600791,6417.0,15.0,False,False
+etki_termico,ETK I-Series,Degradação Térmica,26,385,249,230,19.2,123.1,129.6,122.5,386.0,16.03,0.9938995983935742,6437.0,15.0,False,False
+etki_termico,ETK I-Series,Degradação Térmica,27,389,250,231,19.4,123.8,130.2,123.2,386.2,16.03,0.9976799999999999,6425.0,15.0,False,False
+etki_termico,ETK I-Series,Degradação Térmica,28,389,250,231,19.4,124.5,130.8,123.9,386.2,16.02,0.994004,6434.0,15.0,False,False
+etki_termico,ETK I-Series,Degradação Térmica,29,387,255,236,19.3,125.4,131.4,124.7,385.7,16.01,0.9941960784313725,6416.0,15.0,False,False
+etki_termico,ETK I-Series,Degradação Térmica,30,387,254,235,19.3,126.3,132.2,125.7,386.0,15.98,0.9976102362204723,6423.0,15.0,False,False
+etki_termico,ETK I-Series,Degradação Térmica,31,387,249,230,19.3,127.5,133.2,126.7,386.0,16.03,0.9961646586345382,6418.0,15.0,False,False
+etki_termico,ETK I-Series,Degradação Térmica,32,384,246,227,19.15,128.6,134.1,127.8,385.9,16.03,0.9961178861788619,6413.0,15.0,False,False
+etki_termico,ETK I-Series,Degradação Térmica,33,386,249,230,19.25,129.8,135.2,129.0,385.9,16.03,0.9954899598393575,6430.0,15.0,False,False
+etki_termico,ETK I-Series,Degradação Térmica,34,389,251,232,19.4,130.0,136.3,129.9,386.2,16.02,0.9920318725099602,6427.0,15.0,False,False
+etki_termico,ETK I-Series,Degradação Térmica,35,390,251,232,19.45,130.0,137.0,130.2,386.1,16.0,0.9991434262948208,6417.0,15.0,False,False
+etki_termico,ETK I-Series,Degradação Térmica,36,389,255,236,19.4,130.0,137.5,130.4,385.8,16.02,0.996164705882353,6422.0,15.0,False,False
+etki_termico,ETK I-Series,Degradação Térmica,37,389,254,235,19.4,130.0,137.8,130.5,386.0,16.03,0.9956220472440945,6414.0,15.0,False,False
+etki_termico,ETK I-Series,Degradação Térmica,38,389,249,230,19.4,130.0,138.0,130.7,386.0,16.01,0.9940562248995983,6429.0,15.0,False,False
+etki_termico,ETK I-Series,Degradação Térmica,39,391,252,233,19.5,130.0,138.2,130.8,386.2,16.04,0.9920634920634921,6421.0,15.0,False,False
+etki_termico,ETK I-Series,Degradação Térmica,40,388,253,234,19.35,130.0,138.4,130.9,385.9,16.02,0.9940830039525691,6430.0,15.0,False,False
+etki_termico,ETK I-Series,Degradação Térmica,41,389,251,232,19.4,130.0,138.5,131.0,385.3,16.03,0.9940996015936255,6422.0,15.0,False,False
+etki_termico,ETK I-Series,Degradação Térmica,42,407,283,264,20.3,130.0,138.7,130.8,365.5,15.98,0.9991943462897528,6432.0,15.0,False,False
+etki_termico,ETK I-Series,Degradação Térmica,43,405,279,260,20.2,130.0,138.9,130.9,364.5,15.93,0.9946379928315413,6441.0,15.0,False,False
+etki_termico,ETK I-Series,Degradação Térmica,44,405,276,257,20.2,130.0,139.1,131.1,364.4,15.93,0.997663043478261,6430.0,15.0,False,False
+etki_termico,ETK I-Series,Degradação Térmica,45,406,278,259,20.25,130.0,139.3,131.2,364.3,16.0,0.9959604316546763,6429.0,15.0,False,False
+etki_termico,ETK I-Series,Degradação Térmica,46,407,280,261,20.3,130.0,139.5,131.3,364.3,16.0,0.9964428571428572,6426.0,15.0,False,False
+etki_termico,ETK I-Series,Degradação Térmica,47,407,284,265,20.3,130.0,139.8,131.5,364.1,16.0,0.9947676056338028,6415.0,15.0,False,False
+etki_termico,ETK I-Series,Degradação Térmica,48,405,280,261,20.2,130.0,140.0,131.6,364.0,15.98,0.9928571428571429,6418.0,15.0,False,False
+etki_termico,ETK I-Series,Degradação Térmica,49,405,277,258,20.2,130.0,140.3,131.8,364.4,15.92,0.9977870036101083,6425.0,15.0,False,False
+etki_termico,ETK I-Series,Degradação Térmica,50,404,277,258,20.15,130.0,140.5,131.9,364.3,15.96,0.995956678700361,6414.0,15.0,False,False
+etki_termico,ETK I-Series,Degradação Térmica,51,405,279,260,20.2,130.0,140.8,132.1,364.3,15.97,0.9964946236559139,6425.0,15.0,False,False
+etki_termico,ETK I-Series,Degradação Térmica,52,404,283,264,20.15,130.0,141.1,132.3,364.2,15.97,0.996512367491166,6418.0,15.0,False,False
+etki_termico,ETK I-Series,Degradação Térmica,53,408,282,263,20.35,130.0,141.4,132.5,364.3,15.93,0.9978794326241134,6419.0,15.0,False,False
+etki_termico,ETK I-Series,Degradação Térmica,54,406,277,258,20.25,130.0,141.8,132.7,364.3,15.91,0.9991768953068592,6424.0,15.0,False,False
+etki_termico,ETK I-Series,Degradação Térmica,55,408,279,260,20.35,130.0,142.3,132.9,364.2,15.96,0.9959964157706093,6432.0,15.0,False,False
+etki_termico,ETK I-Series,Degradação Térmica,56,407,279,260,20.3,130.0,142.9,133.2,364.1,15.98,0.9965017921146954,6426.0,15.0,False,False
+etki_termico,ETK I-Series,Degradação Térmica,57,398,275,256,19.85,130.0,143.7,133.5,364.0,16.0,0.9960545454545453,6422.0,15.0,False,False
+etki_termico,ETK I-Series,Degradação Térmica,58,404,282,263,20.15,130.0,144.6,133.8,364.2,15.91,0.9979078014184396,6424.0,15.0,False,False
+etki_termico,ETK I-Series,Degradação Térmica,59,407,278,259,20.3,130.0,145.9,134.2,364.4,15.95,0.9991654676258994,6437.0,15.0,False,False
+etki_termico,ETK I-Series,Degradação Térmica,60,406,280,261,20.25,130.0,147.4,134.7,364.2,15.98,0.9946785714285714,6435.0,15.0,False,False
+etki_termico,ETK I-Series,Degradação Térmica,61,408,279,260,20.35,130.0,149.4,135.2,364.4,15.99,0.9992473118279569,6426.0,15.0,False,False
+etki_termico,ETK I-Series,Degradação Térmica,62,404,284,265,20.15,130.0,152.3,135.8,364.4,15.94,0.9980316901408451,6422.0,15.0,False,False
+etki_termico,ETK I-Series,Degradação Térmica,63,407,285,266,20.3,130.0,160.6,140.9,364.6,15.91,0.9995508771929823,6422.0,15.0,False,False
+etki_termico,ETK I-Series,Degradação Térmica,64,407,281,262,20.3,130.0,173.7,149.4,364.6,15.91,0.9980498220640569,6409.0,15.0,False,False
+etki_termico,ETK I-Series,Degradação Térmica,65,422,316,297,21.05,130.0,190.9,156.9,356.6,15.94,0.9968354430379747,6434.0,15.0,False,False
+etki_termico,ETK I-Series,Degradação Térmica,66,446,343,324,22.25,130.0,210.9,164.3,355.0,15.91,1.0,6425.0,15.0,False,False
+etki_termico,ETK I-Series,Degradação Térmica,67,454,355,336,22.65,130.0,230.6,171.8,354.8,15.89,0.9989746478873238,6434.0,15.0,False,False
+etki_termico,ETK I-Series,Degradação Térmica,68,476,379,360,23.75,130.0,249.6,179.4,354.5,15.88,0.999155672823219,6429.0,15.0,False,False
+etki_termico,ETK I-Series,Degradação Térmica,69,516,424,405,25.75,130.0,268.1,187.1,353.6,15.87,0.9994551886792453,6432.0,15.0,False,False
+etki_termico,ETK I-Series,Degradação Térmica,70,552,461,442,27.55,130.0,287.3,194.8,352.1,15.84,0.9978308026030369,6423.0,15.0,False,False
+etki_termico,ETK I-Series,Degradação Térmica,71,1500,1500,1481,74.95,130.0,231.5,194.9,305.8,2.91,1.0,1736.0,15.0,False,False
+etki_termico,ETK I-Series,Degradação Térmica,72,981,981,961,49.0,130.0,230.2,194.7,247.5,0.03,1.0,1468.0,15.0,False,True
+etki_torque,ETK I-Series,Excesso de Torque,1,398,254,235,19.85,90.9,89.3,88.3,277.5,18.93,0.9942322834645669,6429.0,15.0,False,False
+etki_torque,ETK I-Series,Excesso de Torque,2,395,254,235,19.7,95.3,96.6,93.4,379.4,18.9,0.9964212598425197,6400.0,15.0,False,False
+etki_torque,ETK I-Series,Excesso de Torque,3,395,252,233,19.7,98.3,101.5,96.5,393.1,18.92,0.9920634920634921,6432.0,15.0,False,False
+etki_torque,ETK I-Series,Excesso de Torque,4,220,203,183,10.95,100.2,103.7,98.2,375.2,18.93,0.9898275862068966,6413.0,15.0,True,True
+bolide_termico,Civetta Bolide,Degradação Térmica,1,327,152,133,16.3,94.2,90.9,90.2,379.8,12.64,0.9862763157894738,8236.0,30.0,False,False
+bolide_termico,Civetta Bolide,Degradação Térmica,2,373,198,179,18.6,101.6,100.4,97.9,465.9,12.66,0.993489898989899,8259.0,30.0,False,False
+bolide_termico,Civetta Bolide,Degradação Térmica,3,374,198,179,18.65,107.1,108.1,103.7,469.9,12.66,0.99139898989899,8299.0,30.0,False,False
+bolide_termico,Civetta Bolide,Degradação Térmica,4,374,198,179,18.65,112.1,114.6,108.9,469.7,12.66,0.9912575757575758,8282.0,30.0,False,False
+bolide_termico,Civetta Bolide,Degradação Térmica,5,372,197,178,18.55,116.7,120.1,113.5,470.0,12.67,0.9916598984771574,8264.0,30.0,False,False
+bolide_termico,Civetta Bolide,Degradação Térmica,6,373,199,180,18.6,120.7,125.0,117.7,469.8,12.68,0.9890201005025125,8259.0,30.0,False,False
+bolide_termico,Civetta Bolide,Degradação Térmica,7,373,198,179,18.6,124.4,129.3,121.5,470.1,12.67,0.9913232323232323,8278.0,30.0,False,False
+bolide_termico,Civetta Bolide,Degradação Térmica,8,374,198,179,18.65,127.7,133.2,125.0,469.9,12.66,0.9896161616161617,8272.0,30.0,False,False
+bolide_termico,Civetta Bolide,Degradação Térmica,9,374,197,178,18.65,129.8,136.6,127.9,469.8,12.68,0.9971116751269035,8267.0,30.0,False,False
+bolide_termico,Civetta Bolide,Degradação Térmica,10,373,197,178,18.6,130.0,139.3,129.5,469.8,12.66,0.992984771573604,8285.0,30.0,False,False
+bolide_termico,Civetta Bolide,Degradação Térmica,11,373,197,178,18.6,130.0,141.3,130.3,469.9,12.67,0.9912030456852792,8279.0,30.0,False,False
+bolide_termico,Civetta Bolide,Degradação Térmica,12,374,198,179,18.65,130.0,142.6,130.6,470.0,12.67,0.9894141414141414,8250.0,30.0,False,False
+bolide_termico,Civetta Bolide,Degradação Térmica,13,374,197,178,18.65,130.0,143.4,130.7,469.8,12.68,0.9911624365482234,8264.0,30.0,False,False
+bolide_termico,Civetta Bolide,Degradação Térmica,14,376,198,179,18.75,130.0,143.9,130.8,469.6,12.67,0.9912828282828283,8266.0,30.0,False,False
+bolide_termico,Civetta Bolide,Degradação Térmica,15,376,199,180,18.75,130.0,144.3,130.9,469.9,12.67,0.9890402010050252,8298.0,30.0,False,False
+bolide_termico,Civetta Bolide,Degradação Térmica,16,376,196,177,18.75,130.0,144.5,131.0,469.8,12.66,0.9970918367346939,8248.0,30.0,False,False
+bolide_termico,Civetta Bolide,Degradação Térmica,17,377,198,179,18.8,130.0,144.7,131.1,469.8,12.65,0.9894646464646464,8283.0,30.0,False,False
+bolide_termico,Civetta Bolide,Degradação Térmica,18,377,199,180,18.8,130.0,144.8,131.1,469.9,12.66,0.9890603015075378,8276.0,30.0,False,False
+bolide_termico,Civetta Bolide,Degradação Térmica,19,378,197,178,18.85,130.0,145.0,131.2,469.7,12.65,0.9972182741116751,8252.0,30.0,False,False
+bolide_termico,Civetta Bolide,Degradação Térmica,20,378,198,179,18.85,130.0,145.1,131.3,469.9,12.67,0.9912777777777779,8302.0,30.0,False,False
+bolide_termico,Civetta Bolide,Degradação Térmica,21,379,199,180,18.9,130.0,145.2,131.4,469.8,12.68,0.9872060301507538,8267.0,30.0,False,False
+bolide_termico,Civetta Bolide,Degradação Térmica,22,368,195,176,18.35,130.0,145.3,131.5,469.8,12.68,0.9930051282051282,8276.0,30.0,False,False
+bolide_termico,Civetta Bolide,Degradação Térmica,23,373,195,176,18.6,130.0,145.0,131.5,467.5,12.66,0.9935589743589746,8258.0,30.0,False,False
+bolide_termico,Civetta Bolide,Degradação Térmica,24,372,198,179,18.55,130.0,145.3,131.6,469.7,12.67,0.9871717171717173,8268.0,30.0,False,False
+bolide_termico,Civetta Bolide,Degradação Térmica,25,377,197,178,18.8,130.0,145.5,131.7,469.8,12.65,0.9936446700507614,8258.0,30.0,False,False
+bolide_termico,Civetta Bolide,Degradação Térmica,26,378,198,179,18.85,130.0,145.7,131.8,469.7,12.66,0.9895050505050507,8258.0,30.0,False,False
+bolide_termico,Civetta Bolide,Degradação Térmica,27,379,199,180,18.9,130.0,145.9,131.9,469.7,12.67,0.9890402010050252,8302.0,30.0,False,False
+bolide_termico,Civetta Bolide,Degradação Térmica,28,378,199,180,18.85,130.0,146.0,132.0,469.7,12.66,0.9889798994974875,8275.0,30.0,False,False
+bolide_termico,Civetta Bolide,Degradação Térmica,29,379,198,179,18.9,130.0,146.2,132.2,469.8,12.67,0.9911818181818183,8297.0,30.0,False,False
+bolide_termico,Civetta Bolide,Degradação Térmica,30,379,197,178,18.9,130.0,146.3,132.3,469.6,12.67,0.9953654822335025,8280.0,30.0,False,False
+bolide_termico,Civetta Bolide,Degradação Térmica,31,378,197,178,18.85,130.0,146.5,132.4,469.7,12.66,0.991263959390863,8281.0,30.0,False,False
+bolide_termico,Civetta Bolide,Degradação Térmica,32,379,198,179,18.9,130.0,146.6,132.5,469.7,12.68,0.9912121212121212,8275.0,30.0,False,False
+bolide_termico,Civetta Bolide,Degradação Térmica,33,379,198,179,18.9,130.0,146.8,132.6,469.6,12.67,0.9913080808080807,8294.0,30.0,False,False
+bolide_termico,Civetta Bolide,Degradação Térmica,34,379,198,179,18.9,130.0,146.9,132.8,469.7,12.67,0.9930353535353534,8282.0,30.0,False,False
+bolide_termico,Civetta Bolide,Degradação Térmica,35,378,196,177,18.85,130.0,147.1,132.9,469.7,12.67,0.9953469387755103,8306.0,30.0,False,False
+bolide_termico,Civetta Bolide,Degradação Térmica,36,380,198,179,18.95,130.0,147.3,133.0,469.7,12.67,0.9894545454545455,8277.0,30.0,False,False
+bolide_termico,Civetta Bolide,Degradação Térmica,37,379,198,179,18.9,130.0,147.4,133.2,469.7,12.67,0.9931363636363636,8287.0,30.0,False,False
+bolide_termico,Civetta Bolide,Degradação Térmica,38,379,198,179,18.9,130.0,147.6,133.3,469.8,12.67,0.9912777777777779,8300.0,30.0,False,False
+bolide_termico,Civetta Bolide,Degradação Térmica,39,379,197,178,18.9,130.0,147.7,133.4,469.5,12.67,0.9930507614213198,8280.0,30.0,False,False
+bolide_termico,Civetta Bolide,Degradação Térmica,40,52,52,32,2.55,130.0,146.4,131.5,344.2,12.67,0.9807692307692307,5210.0,30.0,True,True
+bolide_torque,Civetta Bolide,Excesso de Torque,1,369,190,171,18.4,92.9,90.8,89.8,395.0,13.08,0.9909052631578947,8342.0,30.0,False,False
+bolide_torque,Civetta Bolide,Excesso de Torque,2,373,194,175,18.6,98.9,100.0,96.3,476.2,13.1,0.9919432989690721,8339.0,30.0,False,False
+bolide_torque,Civetta Bolide,Excesso de Torque,3,371,194,175,18.5,101.7,106.3,99.3,479.6,13.08,0.9913144329896907,8340.0,30.0,False,False
+bolide_torque,Civetta Bolide,Excesso de Torque,4,368,192,173,18.35,104.2,111.0,102.0,479.7,13.09,0.98865625,8345.0,30.0,False,False
+bolide_torque,Civetta Bolide,Excesso de Torque,5,129,114,94,6.4,102.8,111.4,100.7,426.7,13.09,0.9821228070175438,8343.0,30.0,True,True
+sunburst_termico,Hirochi Sunburst,Degradação Térmica,1,272,156,137,13.55,90.2,88.4,88.2,263.7,6.71,0.9900128205128206,7548.0,15.0,False,False
+sunburst_termico,Hirochi Sunburst,Degradação Térmica,2,360,235,216,17.95,93.4,95.4,92.5,352.2,6.79,0.9973191489361702,7548.0,15.0,False,False
+sunburst_termico,Hirochi Sunburst,Degradação Térmica,3,346,226,207,17.25,96.0,99.8,95.1,363.4,6.76,0.9937743362831859,7561.0,15.0,False,False
+sunburst_termico,Hirochi Sunburst,Degradação Térmica,4,348,227,208,17.35,98.2,103.0,97.3,364.1,6.8,0.9980969162995594,7554.0,15.0,False,False
+sunburst_termico,Hirochi Sunburst,Degradação Térmica,5,350,227,208,17.45,100.2,105.5,99.4,364.3,6.75,0.9946387665198239,7537.0,15.0,False,False
+sunburst_termico,Hirochi Sunburst,Degradação Térmica,6,324,206,187,16.15,102.0,107.6,101.3,364.3,6.79,0.9972524271844662,7537.0,15.0,False,False
+sunburst_termico,Hirochi Sunburst,Degradação Térmica,7,348,225,206,17.35,103.7,109.4,103.0,364.1,6.78,0.9971911111111111,7534.0,15.0,False,False
+sunburst_termico,Hirochi Sunburst,Degradação Térmica,8,355,233,214,17.7,105.2,111.1,104.6,364.5,6.75,0.9958884120171674,7533.0,15.0,False,False
+sunburst_termico,Hirochi Sunburst,Degradação Térmica,9,349,234,215,17.4,106.6,112.6,106.1,364.2,6.8,0.996017094017094,7550.0,15.0,False,False
+sunburst_termico,Hirochi Sunburst,Degradação Térmica,10,345,232,213,17.2,107.9,113.9,107.4,364.2,6.8,0.9939568965517241,7546.0,15.0,False,False
+sunburst_termico,Hirochi Sunburst,Degradação Térmica,11,349,233,214,17.4,109.1,115.2,108.6,364.5,6.75,0.9959012875536482,7542.0,15.0,False,False
+sunburst_termico,Hirochi Sunburst,Degradação Térmica,12,347,225,206,17.3,110.1,116.3,109.7,364.1,6.75,0.9939777777777777,7552.0,15.0,False,False
+sunburst_termico,Hirochi Sunburst,Degradação Térmica,13,349,228,209,17.4,111.2,117.4,110.7,364.2,6.73,0.9948333333333333,7558.0,15.0,False,False
+sunburst_termico,Hirochi Sunburst,Degradação Térmica,14,349,226,207,17.4,112.1,118.3,111.7,364.3,6.79,0.9902477876106195,7552.0,15.0,False,False
+sunburst_termico,Hirochi Sunburst,Degradação Térmica,15,347,229,210,17.3,112.9,119.2,112.5,364.3,6.79,0.9964978165938864,7544.0,15.0,False,False
+sunburst_termico,Hirochi Sunburst,Degradação Térmica,16,349,227,208,17.4,113.6,120.0,113.3,364.5,6.79,0.9958942731277532,7546.0,15.0,False,False
+sunburst_termico,Hirochi Sunburst,Degradação Térmica,17,353,230,211,17.6,114.3,120.8,114.0,364.5,6.79,0.9960130434782609,7565.0,15.0,False,False
+sunburst_termico,Hirochi Sunburst,Degradação Térmica,18,350,237,218,17.45,115.0,121.4,114.6,364.1,6.77,0.9927510548523207,7547.0,15.0,False,False
+sunburst_termico,Hirochi Sunburst,Degradação Térmica,19,348,234,215,17.35,115.5,122.0,115.2,364.4,6.8,0.9972435897435898,7532.0,15.0,False,False
+sunburst_termico,Hirochi Sunburst,Degradação Térmica,20,348,233,214,17.35,116.1,122.6,115.8,364.3,6.8,0.9973948497854077,7547.0,15.0,False,False
+sunburst_termico,Hirochi Sunburst,Degradação Térmica,21,346,222,203,17.25,116.5,123.1,116.3,364.6,6.79,0.990063063063063,7560.0,15.0,False,False
+sunburst_termico,Hirochi Sunburst,Degradação Térmica,22,346,227,208,17.25,117.0,123.6,116.7,364.3,6.78,0.9948237885462554,7548.0,15.0,False,False
+sunburst_termico,Hirochi Sunburst,Degradação Térmica,23,349,227,208,17.4,117.4,124.0,117.2,364.3,6.8,0.9936960352422908,7556.0,15.0,False,False
+sunburst_termico,Hirochi Sunburst,Degradação Térmica,24,347,223,204,17.3,117.8,124.4,117.5,364.2,6.78,0.9979506726457399,7536.0,15.0,False,False
+sunburst_termico,Hirochi Sunburst,Degradação Térmica,25,351,228,209,17.5,118.1,124.8,117.9,364.0,6.8,0.9939122807017545,7551.0,15.0,False,False
+sunburst_termico,Hirochi Sunburst,Degradação Térmica,26,349,229,210,17.4,118.4,125.1,118.2,364.5,6.79,0.9971877729257642,7563.0,15.0,False,False
+sunburst_termico,Hirochi Sunburst,Degradação Térmica,27,352,236,217,17.55,118.7,125.4,118.5,364.5,6.8,0.9972245762711864,7551.0,15.0,False,False
+sunburst_termico,Hirochi Sunburst,Degradação Térmica,28,350,235,216,17.45,118.9,125.7,118.8,364.2,6.8,0.996136170212766,7541.0,15.0,False,False
+sunburst_termico,Hirochi Sunburst,Degradação Térmica,29,349,236,217,17.4,119.2,125.9,119.0,364.3,6.77,0.9940084745762713,7549.0,15.0,False,False
+sunburst_termico,Hirochi Sunburst,Degradação Térmica,30,351,227,208,17.5,119.4,126.2,119.2,364.5,6.77,0.9923215859030837,7555.0,15.0,False,False
+sunburst_termico,Hirochi Sunburst,Degradação Térmica,31,349,228,209,17.4,119.6,126.4,119.4,364.3,6.79,0.9942017543859649,7549.0,15.0,False,False
+sunburst_termico,Hirochi Sunburst,Degradação Térmica,32,347,226,207,17.3,119.8,126.6,119.6,364.3,6.76,0.9936725663716813,7548.0,15.0,False,False
+sunburst_termico,Hirochi Sunburst,Degradação Térmica,33,350,228,209,17.45,120.0,126.8,119.8,364.5,6.78,0.9948947368421053,7549.0,15.0,False,False
+sunburst_termico,Hirochi Sunburst,Degradação Térmica,34,352,229,210,17.55,120.1,127.0,120.0,364.3,6.8,0.9959344978165939,7551.0,15.0,False,False
+sunburst_termico,Hirochi Sunburst,Degradação Térmica,35,351,229,210,17.5,120.3,127.1,120.1,364.3,6.79,0.9958689956331878,7545.0,15.0,False,False
+sunburst_termico,Hirochi Sunburst,Degradação Térmica,36,348,234,215,17.35,120.4,127.2,120.3,363.3,6.76,0.9941111111111112,7538.0,15.0,False,False
+sunburst_termico,Hirochi Sunburst,Degradação Térmica,37,365,260,241,18.2,121.6,127.7,121.3,345.2,6.75,0.9945884615384614,7550.0,15.0,False,False
+sunburst_termico,Hirochi Sunburst,Degradação Térmica,38,367,253,234,18.3,126.2,129.5,124.6,344.2,6.78,0.993201581027668,7539.0,15.0,False,False
+sunburst_termico,Hirochi Sunburst,Degradação Térmica,39,371,267,248,18.5,130.0,134.0,130.9,329.8,6.73,0.9964232209737829,7540.0,15.0,False,False
+sunburst_termico,Hirochi Sunburst,Degradação Térmica,40,390,287,268,19.45,130.0,140.2,138.1,327.0,6.77,0.9942961672473868,7535.0,15.0,False,False
+sunburst_termico,Hirochi Sunburst,Degradação Térmica,41,388,284,265,19.35,130.0,146.7,144.7,326.6,6.79,0.9967676056338028,7533.0,15.0,False,False
+sunburst_termico,Hirochi Sunburst,Degradação Térmica,42,387,293,274,19.3,130.0,153.1,150.9,326.5,6.78,0.9941058020477817,7528.0,15.0,False,False
+sunburst_termico,Hirochi Sunburst,Degradação Térmica,43,387,287,268,19.3,130.0,163.0,156.8,327.8,6.77,0.996822299651568,7533.0,15.0,False,False
+sunburst_termico,Hirochi Sunburst,Degradação Térmica,44,364,321,302,18.15,130.0,218.4,163.8,334.6,6.7,0.9968847352024922,7527.0,15.0,False,True
+sunburst_torque,Hirochi Sunburst,Excesso de Torque,1,341,219,200,17.0,90.4,88.7,88.4,269.6,8.18,0.9962237442922375,7853.0,15.0,False,False
+sunburst_torque,Hirochi Sunburst,Excesso de Torque,2,336,211,192,16.75,93.9,95.7,92.8,358.0,8.17,0.9924691943127962,7846.0,15.0,False,False
+sunburst_torque,Hirochi Sunburst,Excesso de Torque,3,339,214,195,16.9,96.6,100.3,95.5,368.5,8.17,0.9947803738317756,7848.0,15.0,False,False
+sunburst_torque,Hirochi Sunburst,Excesso de Torque,4,337,213,194,16.8,99.0,103.5,98.0,369.2,8.11,0.9926150234741784,7854.0,15.0,False,False
+sunburst_torque,Hirochi Sunburst,Excesso de Torque,5,334,212,193,16.65,101.2,106.2,100.3,369.1,8.13,0.990367924528302,7817.0,15.0,False,False
+sunburst_torque,Hirochi Sunburst,Excesso de Torque,6,337,212,193,16.8,103.2,108.4,102.4,369.6,8.17,0.9962971698113208,7850.0,15.0,False,False
+sunburst_torque,Hirochi Sunburst,Excesso de Torque,7,332,217,198,16.55,105.0,110.4,104.2,369.1,8.16,0.992741935483871,7856.0,15.0,False,False
+sunburst_torque,Hirochi Sunburst,Excesso de Torque,8,334,216,197,16.65,106.7,112.2,106.0,369.1,8.15,0.9964444444444445,7828.0,15.0,False,False
+sunburst_torque,Hirochi Sunburst,Excesso de Torque,9,333,218,199,16.6,108.2,113.8,107.5,369.1,8.11,0.9927614678899083,7850.0,15.0,False,False
+sunburst_torque,Hirochi Sunburst,Excesso de Torque,10,337,210,191,16.8,109.6,115.3,109.0,369.4,8.12,0.9946761904761905,7863.0,15.0,False,False
+sunburst_torque,Hirochi Sunburst,Excesso de Torque,11,333,210,191,16.6,110.9,116.7,110.2,369.3,8.16,0.9978714285714285,7841.0,15.0,False,False
+sunburst_torque,Hirochi Sunburst,Excesso de Torque,12,81,74,54,4.0,110.1,116.0,109.2,316.4,8.08,0.9727972972972972,7841.0,15.0,True,True
