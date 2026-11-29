@@ -190,27 +190,25 @@ def avaliar_prognostico_causal(
     fator_colapso_termico=150.0,
     fator_risco_pos_130c=1.50,
     pct_termico_corte=60.0,
+    fator_salto_abrupto=3.0,
+    temp_agua_corte_termico=100.0,
 ):
     """
     Executa o monitoramento passada a passada de forma 100% CAUSAL (sem lookahead bias):
       - Na passada k, consulta exclusivamente dados de 1 até k;
-      - Infere o perfil ativo da falha (térmico vs. mecânico) pela causa raiz observada até k;
-      - Projeta RUL_Termico rumo ao limite físico de 130 °C (quando em regime térmico);
-      - Projeta RUL_Colapso via regressão linear do MSE sobre a janela móvel;
-      - Classifica cada passada em 6 estados ordenados estritamente do mais severo ao mais leve:
-          1. COLAPSO_CATASTROFICO
-          2. CALIBRANDO_TENDENCIA
-          3. RISCO_QUEBRA_IMINENTE
-          4. DANO_PERMANENTE_130C
-          5. ANOMALIA_DETECTADA
-          6. SAUDAVEL
+      - No instante do primeiro rompimento do limiar (Ponto P), identifica o perfil da anomalia:
+          * Salto abrupto (MSE >= 3.0 * limiar_alerta) com água nominal (< 100 °C) -> 'mecanico'
+          * Aumento gradual com água >= 100 °C e dominância térmica >= 60% -> 'termico'
+        Saturação física da água (>= 130 °C) sempre força o modo térmico.
+      - Projeta RUL_Termico rumo a 130 °C e RUL_Colapso via regressão linear sobre o MSE;
+      - Classifica cada passada em 6 estados ordenados do mais severo ao mais leve.
     """
     hist = historico_consolidado.copy().sort_values("numero_passada").reset_index(drop=True)
     limiar_alerta = float(hist["limiar_alerta"].iloc[0])
 
-    # Variáveis de memória estritamente causal (atualizadas somente com dados já observados)
     agua_atingiu_130c = False
     mse_ref_130c = None
+    perfil_travado = None
 
     perfis_causais = []
     limiares_colapso_usados = []
@@ -226,19 +224,34 @@ def avaliar_prognostico_causal(
         pct_termico = float(hist.loc[idx, "pct_erro_termico"]) if pd.notna(hist.loc[idx, "pct_erro_termico"]) else 0.0
         acima_limiar = bool(hist.loc[idx, "acima_limiar"])
 
-        # Atualiza memória causal de saturação térmica (130 °C) apenas quando efetivamente ocorre
         if agua_max >= TEMPERATURA_SATURACAO_AGUA:
             if not agua_atingiu_130c:
                 agua_atingiu_130c = True
                 if pd.notna(erro_atual):
                     mse_ref_130c = float(erro_atual)
 
-        # Classificação causal do perfil de falha observada até o momento
-        modo_termico_ativo = agua_atingiu_130c or (acima_limiar and pct_termico >= pct_termico_corte)
+        # Classificação causal travada no primeiro rompimento do Limiar_alerta (Ponto P)
+        if acima_limiar and perfil_travado is None and pd.notna(erro_atual):
+            razao_salto = float(erro_atual) / limiar_alerta
+            if razao_salto >= fator_salto_abrupto and agua_max < temp_agua_corte_termico:
+                perfil_travado = "mecanico"
+            elif agua_max >= temp_agua_corte_termico and pct_termico >= pct_termico_corte:
+                perfil_travado = "termico"
+            elif pct_termico >= 70.0:
+                perfil_travado = "termico"
+            else:
+                perfil_travado = "mecanico"
+
+        if agua_atingiu_130c:
+            modo_termico_ativo = True
+        elif perfil_travado is not None:
+            modo_termico_ativo = (perfil_travado == "termico")
+        else:
+            modo_termico_ativo = False
+
         perfil_atual = "termico" if modo_termico_ativo else "mecanico"
         perfis_causais.append(perfil_atual)
 
-        # Teto causal de colapso (externo via LOVO ou relativo ao próprio Limiar_alerta)
         if limiar_colapso_externo is not None:
             limiar_colapso_ativo = float(limiar_colapso_externo)
         elif modo_termico_ativo:
@@ -247,7 +260,7 @@ def avaliar_prognostico_causal(
             limiar_colapso_ativo = limiar_alerta * fator_colapso_mecanico
         limiares_colapso_usados.append(limiar_colapso_ativo)
 
-        # 1. PRIORIDADE MÁXIMA: Quebra física real (engineRunning == False)
+        # 1. Colapso físico real (engineRunning == False)
         if quebrou:
             taxas_degradacao.append(np.nan)
             ruls_termicos.append(0.0 if modo_termico_ativo else np.nan)
@@ -255,7 +268,7 @@ def avaliar_prognostico_causal(
             status_motor.append("COLAPSO_CATASTROFICO")
             continue
 
-        # 2. CALIBRAÇÃO: Aguarda pontos mínimos para ajustar a reta de tendência
+        # 2. Calibração inicial da janela de tendência
         if idx + 1 < janela_tendencia or pd.isna(erro_atual):
             taxas_degradacao.append(np.nan)
             ruls_termicos.append(np.nan)
@@ -263,7 +276,6 @@ def avaliar_prognostico_causal(
             status_motor.append("CALIBRANDO_TENDENCIA")
             continue
 
-        # Regressão linear causal sobre as últimas `janela_tendencia` passadas (sem olhar o futuro)
         fatia = hist.iloc[idx - janela_tendencia + 1 : idx + 1]
         fatia_valida = fatia.dropna(subset=["erro_mse"])
 
@@ -283,7 +295,7 @@ def avaliar_prognostico_causal(
 
         taxas_degradacao.append(float(taxa_mse))
 
-        # --- CÁLCULO CAUSAL DA RUL TÉRMICA (ESTÁGIO 1: RUMO AOS 130 °C) ---
+        # --- RUL TÉRMICA (ESTÁGIO 1: RUMO AOS 130 °C) ---
         if not modo_termico_ativo:
             r1 = np.nan
         elif agua_atingiu_130c:
@@ -294,7 +306,7 @@ def avaliar_prognostico_causal(
             r1 = round(max(0.0, (TEMPERATURA_SATURACAO_AGUA - agua_max) / taxa_agua), 1)
         ruls_termicos.append(r1)
 
-        # --- CÁLCULO CAUSAL DA RUL DE COLAPSO (ESTÁGIO 2: RUMO AO LIMIAR DE COLAPSO) ---
+        # --- RUL DE COLAPSO (ESTÁGIO 2: RUMO AO LIMIAR DE COLAPSO) ---
         if not acima_limiar:
             r2 = np.inf
         elif erro_atual >= limiar_colapso_ativo:
@@ -305,7 +317,7 @@ def avaliar_prognostico_causal(
             r2 = round(max(0.0, (limiar_colapso_ativo - float(erro_atual)) / taxa_mse), 1)
         ruls_colapsos.append(r2)
 
-        # --- ÁRVORE DE DECISÃO DOS 6 ESTADOS (ESTRITAMENTE DO MAIS SEVERO PARA O MAIS LEVE) ---
+        # --- ÁRVORE DE DECISÃO DOS 6 ESTADOS (DO MAIS SEVERO AO MAIS LEVE) ---
         em_risco_iminente = False
         if acima_limiar:
             if modo_termico_ativo:

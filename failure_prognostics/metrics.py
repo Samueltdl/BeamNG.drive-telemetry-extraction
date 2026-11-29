@@ -152,27 +152,37 @@ def avaliar_cenario_completo(
     antecipacao_pct = round((delta_k_ia / k_quebra) * 100.0, 1) if (delta_k_ia is not None and k_quebra > 0) else 0.0
     validado_go_nogo = bool(delta_k_ia is not None and delta_k_ia >= 1)
 
-    # 4. Erro Médio Absoluto (MAE) das projeções finitas de RUL na zona de aproximação
-    # 4a. MAE da RUL_Termico nas últimas 5 passadas antes de atingir 130 °C
+    # 4. Erro Médio Absoluto (MAE) estritamente PRÉ-EVENTO (exclui a própria passada de 130°C / quebra)
+    # 4a. MAE da RUL_Termico nas últimas 5 passadas ANTES de atingir 130 °C
     mae_rul_termico = np.nan
     pass_130 = df.loc[df["temp_agua_max"] >= 130.0, "numero_passada"]
     if not pass_130.empty:
         k_130 = int(pass_130.min())
-        zona_t = df[(df["numero_passada"] >= max(1, k_130 - 5)) & (df["numero_passada"] <= k_130)].copy()
+        zona_t = df[(df["numero_passada"] >= max(1, k_130 - 5)) & (df["numero_passada"] < k_130)].copy()
         zona_t = zona_t[np.isfinite(zona_t["RUL_Termico"])]
         if not zona_t.empty:
             rul_real_t = np.maximum(0, k_130 - zona_t["numero_passada"].values)
             mae_rul_termico = round(float(np.mean(np.abs(zona_t["RUL_Termico"].values - rul_real_t))), 2)
 
-    # 4b. MAE da RUL_Colapso nas passadas em RISCO_QUEBRA_IMINENTE ou nas últimas 5 pré-quebra
-    zona_c = df[df["status"].isin(["RISCO_QUEBRA_IMINENTE", "COLAPSO_CATASTROFICO"])].copy()
+    # 4b. MAE da RUL_Colapso estritamente PRÉ-COLAPSO (exclui motor_quebrou == True)
+    df_pre = df[~df["motor_quebrou"].astype(bool)].copy()
+    zona_c = df_pre[df_pre["status"] == "RISCO_QUEBRA_IMINENTE"].copy()
     zona_c = zona_c[np.isfinite(zona_c["RUL_Colapso"])]
     if zona_c.empty:
-        zona_c = df[df["numero_passada"] >= max(1, k_quebra - 5)].copy()
+        zona_c = df_pre[(df_pre["numero_passada"] >= max(1, k_quebra - 5)) & (df_pre["acima_limiar"])].copy()
         zona_c = zona_c[np.isfinite(zona_c["RUL_Colapso"])]
     mae_rul_colapso = (
         round(float(np.mean(np.abs(zona_c["RUL_Colapso"].values - zona_c["rul_real_colapso"].values))), 2)
         if not zona_c.empty
+        else np.nan
+    )
+
+    # 4c. MAE complementar nas últimas 3 passadas pré-colapso com alerta ativo
+    zona_c3 = df_pre[(df_pre["numero_passada"] >= max(1, k_quebra - 3)) & (df_pre["acima_limiar"])].copy()
+    zona_c3 = zona_c3[np.isfinite(zona_c3["RUL_Colapso"])]
+    mae_rul_colapso_ult3 = (
+        round(float(np.mean(np.abs(zona_c3["RUL_Colapso"].values - zona_c3["rul_real_colapso"].values))), 2)
+        if not zona_c3.empty
         else np.nan
     )
 
@@ -198,6 +208,7 @@ def avaliar_cenario_completo(
         "validado_go_nogo": validado_go_nogo,
         "mae_rul_termico": mae_rul_termico,
         "mae_rul_colapso": mae_rul_colapso,
+        "mae_rul_colapso_ult3": mae_rul_colapso_ult3,
         # Métricas Autoencoder
         "TP": met_ia["TP"],
         "TN": met_ia["TN"],
