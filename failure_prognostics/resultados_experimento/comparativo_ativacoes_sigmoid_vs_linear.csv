@@ -1,9 +1,0 @@
-cenario_id,protocolo,k_quebra,k_ecu,limiar_alerta_sig,k_alerta_sig,delta_k_ia_sig,FP_sig,FN_sig,precisao_sig,recall_sig,f1_score_sig,fpr_janelas_base_pct_sig,razao_pico_base_sig,mae_rul_colapso_sig,top1_sensor_sig,top1_pct_sig,limiar_alerta_lin,k_alerta_lin,delta_k_ia_lin,FP_lin,FN_lin,precisao_lin,recall_lin,f1_score_lin,fpr_janelas_base_pct_lin,razao_pico_base_lin,mae_rul_colapso_lin,top1_sensor_lin,top1_pct_lin
-covet_termico,Degradação Térmica,40,,0.017336,5,35,0,1,1.0,0.973,0.9863,2.12,979.7,4.63,engineBlockTemperature,39.2,0.014058,6,34,0,2,1.0,0.9459,0.9722,0.14,529.06,5.62,engineBlockTemperature,29.26
-covet_torque,Excesso de Torque,4,4.0,0.023943,2,2,0,0,1.0,1.0,1.0,0.83,40.01,0.0,engineBlockTemperature,27.94,0.018821,2,2,0,0,1.0,1.0,1.0,0.83,50.76,0.0,engineBlockTemperature,27.12
-etki_termico,Degradação Térmica,72,,0.008809,5,67,0,0,1.0,1.0,1.0,1.13,5105.11,3.85,engineBlockTemperature,52.39,0.009502,6,66,0,1,1.0,0.9853,0.9926,1.13,1963.29,3.3,engineBlockTemperature,49.6
-etki_torque,Excesso de Torque,4,4.0,0.011445,2,2,0,0,1.0,1.0,1.0,2.13,247.21,0.0,oil_temperature,37.78,0.010159,2,2,0,0,1.0,1.0,1.0,2.55,223.54,0.0,oil_temperature,37.14
-bolide_termico,Degradação Térmica,40,40.0,0.015525,5,35,0,1,1.0,0.973,0.9863,0.81,85.12,312.85,engineBlockTemperature,55.61,0.02836,8,32,0,4,1.0,0.8919,0.9429,0.0,15.4,1046.0,engineBlockTemperature,43.18
-bolide_torque,Excesso de Torque,5,5.0,0.019561,2,3,0,0,1.0,1.0,1.0,0.0,140.14,0.0,oil_temperature,55.38,0.017447,2,3,0,0,1.0,1.0,1.0,0.0,136.82,0.0,oil_temperature,41.34
-sunburst_termico,Degradação Térmica,44,,0.008627,6,38,0,1,1.0,0.975,0.9873,1.79,1403.2,0.4,engineBlockTemperature,88.82,0.008699,6,38,0,1,1.0,0.975,0.9873,1.79,746.79,0.62,engineBlockTemperature,64.98
-sunburst_torque,Excesso de Torque,12,12.0,0.015309,2,10,0,0,1.0,1.0,1.0,0.0,607.91,0.0,oil_temperature,46.77,0.013872,2,10,0,0,1.0,1.0,1.0,0.0,574.93,0.5,oil_temperature,37.03

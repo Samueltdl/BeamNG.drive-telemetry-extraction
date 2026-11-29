@@ -1,7 +1,0 @@
-ativacao_saida,grupo,n_cenarios,TP_sum,TN_sum,FP_sum,FN_sum,precisao_macro,recall_macro,f1_macro,f1_micro,delta_k_medio,ecu_f1_macro
-sigmoid,Degradação Térmica,4,179,14,0,3,1.0,0.9802,0.99,0.9917,43.75,0.0132
-sigmoid,Excesso de Torque,4,21,4,0,0,1.0,1.0,1.0,1.0,4.25,0.3917
-sigmoid,Consolidado Global (8 cenários),8,200,18,0,3,1.0,0.9901,0.995,0.9926,24.0,0.2024
-linear,Degradação Térmica,4,174,14,0,8,1.0,0.9495,0.9737,0.9775,42.5,0.0132
-linear,Excesso de Torque,4,21,4,0,0,1.0,1.0,1.0,1.0,4.25,0.3917
-linear,Consolidado Global (8 cenários),8,195,18,0,8,1.0,0.9748,0.9869,0.9799,23.38,0.2024
