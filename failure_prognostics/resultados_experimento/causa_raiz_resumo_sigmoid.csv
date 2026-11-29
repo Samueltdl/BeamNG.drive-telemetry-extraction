@@ -1,81 +1,81 @@
 ativacao_saida,cenario_id,veiculo,protocolo,sensor,mse_medio,contribuicao_pct
-sigmoid,covet_termico,Ibishu Covet,Degradação Térmica,engineBlockTemperature,3.328978754139224,39.2
-sigmoid,covet_termico,Ibishu Covet,Degradação Térmica,oil_temperature,3.2745531427051553,38.56
-sigmoid,covet_termico,Ibishu Covet,Degradação Térmica,water_temperature,1.493758823454234,17.59
-sigmoid,covet_termico,Ibishu Covet,Degradação Térmica,wheelspeed,0.09333525254323399,1.1
-sigmoid,covet_termico,Ibishu Covet,Degradação Térmica,rpm,0.08032522838361687,0.95
-sigmoid,covet_termico,Ibishu Covet,Degradação Térmica,turboBoost,0.0714144564152816,0.84
-sigmoid,covet_termico,Ibishu Covet,Degradação Térmica,turboRPM,0.06517311808066101,0.77
-sigmoid,covet_termico,Ibishu Covet,Degradação Térmica,exhaust_flow,0.053386758866732116,0.63
-sigmoid,covet_termico,Ibishu Covet,Degradação Térmica,exhaustTemperature,0.025742346724379597,0.3
-sigmoid,covet_termico,Ibishu Covet,Degradação Térmica,engine_load,0.005009622116931945,0.06
-sigmoid,covet_torque,Ibishu Covet,Excesso de Torque,engineBlockTemperature,0.4056587069943857,27.94
-sigmoid,covet_torque,Ibishu Covet,Excesso de Torque,wheelspeed,0.2965975189546278,20.43
-sigmoid,covet_torque,Ibishu Covet,Excesso de Torque,turboBoost,0.1958803579062287,13.49
-sigmoid,covet_torque,Ibishu Covet,Excesso de Torque,rpm,0.1889754692093113,13.01
-sigmoid,covet_torque,Ibishu Covet,Excesso de Torque,engine_load,0.13843851923357323,9.53
-sigmoid,covet_torque,Ibishu Covet,Excesso de Torque,turboRPM,0.13066352196200914,9.0
-sigmoid,covet_torque,Ibishu Covet,Excesso de Torque,exhaustTemperature,0.05938963838196517,4.09
-sigmoid,covet_torque,Ibishu Covet,Excesso de Torque,oil_temperature,0.028488844115619985,1.96
-sigmoid,covet_torque,Ibishu Covet,Excesso de Torque,exhaust_flow,0.006558263039815524,0.45
-sigmoid,covet_torque,Ibishu Covet,Excesso de Torque,water_temperature,0.0013521797337941906,0.09
-sigmoid,etki_termico,ETK I-Series,Degradação Térmica,engineBlockTemperature,6.5028010095722655,52.39
-sigmoid,etki_termico,ETK I-Series,Degradação Térmica,oil_temperature,4.146372259946429,33.4
-sigmoid,etki_termico,ETK I-Series,Degradação Térmica,water_temperature,1.6617071990288546,13.39
-sigmoid,etki_termico,ETK I-Series,Degradação Térmica,exhaustTemperature,0.03052703675209923,0.25
-sigmoid,etki_termico,ETK I-Series,Degradação Térmica,rpm,0.024181346216746984,0.19
-sigmoid,etki_termico,ETK I-Series,Degradação Térmica,turboBoost,0.01496187421371179,0.12
-sigmoid,etki_termico,ETK I-Series,Degradação Térmica,wheelspeed,0.01453158117030203,0.12
-sigmoid,etki_termico,ETK I-Series,Degradação Térmica,exhaust_flow,0.007777147307598727,0.06
-sigmoid,etki_termico,ETK I-Series,Degradação Térmica,turboRPM,0.0065922210178384665,0.05
-sigmoid,etki_termico,ETK I-Series,Degradação Térmica,engine_load,0.003232021297281687,0.03
-sigmoid,etki_torque,ETK I-Series,Excesso de Torque,oil_temperature,0.944083200202328,37.78
-sigmoid,etki_torque,ETK I-Series,Excesso de Torque,engineBlockTemperature,0.869782173901951,34.8
-sigmoid,etki_torque,ETK I-Series,Excesso de Torque,wheelspeed,0.23351343211295542,9.34
-sigmoid,etki_torque,ETK I-Series,Excesso de Torque,exhaustTemperature,0.13819383632209623,5.53
-sigmoid,etki_torque,ETK I-Series,Excesso de Torque,turboBoost,0.11225204982717536,4.49
-sigmoid,etki_torque,ETK I-Series,Excesso de Torque,water_temperature,0.0947659412235952,3.79
-sigmoid,etki_torque,ETK I-Series,Excesso de Torque,rpm,0.053406287063286345,2.14
-sigmoid,etki_torque,ETK I-Series,Excesso de Torque,turboRPM,0.036767828428220344,1.47
-sigmoid,etki_torque,ETK I-Series,Excesso de Torque,exhaust_flow,0.011103001733526845,0.44
-sigmoid,etki_torque,ETK I-Series,Excesso de Torque,engine_load,0.005284319104028647,0.21
-sigmoid,bolide_termico,Civetta Bolide,Degradação Térmica,engineBlockTemperature,1.2446566770402114,55.61
-sigmoid,bolide_termico,Civetta Bolide,Degradação Térmica,oil_temperature,0.6797876975318037,30.37
-sigmoid,bolide_termico,Civetta Bolide,Degradação Térmica,water_temperature,0.22286856663704332,9.96
-sigmoid,bolide_termico,Civetta Bolide,Degradação Térmica,turboBoost,0.024667290364281794,1.1
-sigmoid,bolide_termico,Civetta Bolide,Degradação Térmica,exhaust_flow,0.017302955730330513,0.77
-sigmoid,bolide_termico,Civetta Bolide,Degradação Térmica,exhaustTemperature,0.012262802909011102,0.55
-sigmoid,bolide_termico,Civetta Bolide,Degradação Térmica,turboRPM,0.011547318823333843,0.52
-sigmoid,bolide_termico,Civetta Bolide,Degradação Térmica,rpm,0.00968542951865884,0.43
-sigmoid,bolide_termico,Civetta Bolide,Degradação Térmica,wheelspeed,0.008861299665331049,0.4
-sigmoid,bolide_termico,Civetta Bolide,Degradação Térmica,engine_load,0.006355197018707162,0.28
-sigmoid,bolide_torque,Civetta Bolide,Excesso de Torque,oil_temperature,1.9608233398978423,55.38
-sigmoid,bolide_torque,Civetta Bolide,Excesso de Torque,engineBlockTemperature,0.9537381032044869,26.94
-sigmoid,bolide_torque,Civetta Bolide,Excesso de Torque,wheelspeed,0.2983520764731069,8.43
-sigmoid,bolide_torque,Civetta Bolide,Excesso de Torque,water_temperature,0.09141369654876205,2.58
-sigmoid,bolide_torque,Civetta Bolide,Excesso de Torque,rpm,0.08346746442902131,2.36
-sigmoid,bolide_torque,Civetta Bolide,Excesso de Torque,turboBoost,0.0533856903402187,1.51
-sigmoid,bolide_torque,Civetta Bolide,Excesso de Torque,turboRPM,0.04770309243757273,1.35
-sigmoid,bolide_torque,Civetta Bolide,Excesso de Torque,exhaustTemperature,0.022705157057593354,0.64
-sigmoid,bolide_torque,Civetta Bolide,Excesso de Torque,exhaust_flow,0.02211571301507356,0.62
-sigmoid,bolide_torque,Civetta Bolide,Excesso de Torque,engine_load,0.0068948973133388936,0.19
-sigmoid,sunburst_termico,Hirochi Sunburst,Degradação Térmica,engineBlockTemperature,3.1795663176105937,88.82
-sigmoid,sunburst_termico,Hirochi Sunburst,Degradação Térmica,oil_temperature,0.17991335543281164,5.03
-sigmoid,sunburst_termico,Hirochi Sunburst,Degradação Térmica,water_temperature,0.11307836184384609,3.16
-sigmoid,sunburst_termico,Hirochi Sunburst,Degradação Térmica,wheelspeed,0.05295159957565641,1.48
-sigmoid,sunburst_termico,Hirochi Sunburst,Degradação Térmica,rpm,0.017886811580644688,0.5
-sigmoid,sunburst_termico,Hirochi Sunburst,Degradação Térmica,exhaustTemperature,0.01450609192063503,0.41
-sigmoid,sunburst_termico,Hirochi Sunburst,Degradação Térmica,exhaust_flow,0.008520342984661741,0.24
-sigmoid,sunburst_termico,Hirochi Sunburst,Degradação Térmica,turboBoost,0.007614390280304558,0.21
-sigmoid,sunburst_termico,Hirochi Sunburst,Degradação Térmica,engine_load,0.0036266436555884296,0.1
-sigmoid,sunburst_termico,Hirochi Sunburst,Degradação Térmica,turboRPM,0.0021081856271641885,0.06
-sigmoid,sunburst_torque,Hirochi Sunburst,Excesso de Torque,oil_temperature,4.952526295720761,46.77
-sigmoid,sunburst_torque,Hirochi Sunburst,Excesso de Torque,engineBlockTemperature,4.239787574810604,40.04
-sigmoid,sunburst_torque,Hirochi Sunburst,Excesso de Torque,water_temperature,0.8449562802186776,7.98
-sigmoid,sunburst_torque,Hirochi Sunburst,Excesso de Torque,wheelspeed,0.2434874093675149,2.3
-sigmoid,sunburst_torque,Hirochi Sunburst,Excesso de Torque,exhaustTemperature,0.12169313799439542,1.15
-sigmoid,sunburst_torque,Hirochi Sunburst,Excesso de Torque,rpm,0.07205314492522039,0.68
-sigmoid,sunburst_torque,Hirochi Sunburst,Excesso de Torque,turboBoost,0.0516441891246355,0.49
-sigmoid,sunburst_torque,Hirochi Sunburst,Excesso de Torque,turboRPM,0.02955731632492065,0.28
-sigmoid,sunburst_torque,Hirochi Sunburst,Excesso de Torque,exhaust_flow,0.018507395859137528,0.17
-sigmoid,sunburst_torque,Hirochi Sunburst,Excesso de Torque,engine_load,0.01423369476850113,0.13
+sigmoid,covet_termico,Ibishu Covet,Degradação Térmica,engineBlockTemperature,3.3364362716674805,40.06
+sigmoid,covet_termico,Ibishu Covet,Degradação Térmica,oil_temperature,3.275546073913574,39.33
+sigmoid,covet_termico,Ibishu Covet,Degradação Térmica,water_temperature,1.5045653581619263,18.06
+sigmoid,covet_termico,Ibishu Covet,Degradação Térmica,exhaust_flow,0.05353511869907379,0.64
+sigmoid,covet_termico,Ibishu Covet,Degradação Térmica,turboBoost,0.0466095469892025,0.56
+sigmoid,covet_termico,Ibishu Covet,Degradação Térmica,rpm,0.03321849927306175,0.4
+sigmoid,covet_termico,Ibishu Covet,Degradação Térmica,wheelspeed,0.029683265835046768,0.36
+sigmoid,covet_termico,Ibishu Covet,Degradação Térmica,exhaustTemperature,0.02387777343392372,0.29
+sigmoid,covet_termico,Ibishu Covet,Degradação Térmica,turboRPM,0.020732425153255463,0.25
+sigmoid,covet_termico,Ibishu Covet,Degradação Térmica,engine_load,0.00490726949647069,0.06
+sigmoid,covet_torque,Ibishu Covet,Excesso de Torque,engineBlockTemperature,0.41635552048683167,28.72
+sigmoid,covet_torque,Ibishu Covet,Excesso de Torque,wheelspeed,0.287616103887558,19.84
+sigmoid,covet_torque,Ibishu Covet,Excesso de Torque,turboBoost,0.19882254302501678,13.72
+sigmoid,covet_torque,Ibishu Covet,Excesso de Torque,rpm,0.1759125143289566,12.14
+sigmoid,covet_torque,Ibishu Covet,Excesso de Torque,engine_load,0.138427272439003,9.55
+sigmoid,covet_torque,Ibishu Covet,Excesso de Torque,turboRPM,0.13430725038051605,9.27
+sigmoid,covet_torque,Ibishu Covet,Excesso de Torque,exhaustTemperature,0.061373401433229446,4.23
+sigmoid,covet_torque,Ibishu Covet,Excesso de Torque,oil_temperature,0.02878591977059841,1.99
+sigmoid,covet_torque,Ibishu Covet,Excesso de Torque,exhaust_flow,0.006562049966305494,0.45
+sigmoid,covet_torque,Ibishu Covet,Excesso de Torque,water_temperature,0.0014544945443049073,0.1
+sigmoid,etki_termico,ETK I-Series,Degradação Térmica,engineBlockTemperature,6.501588821411133,52.18
+sigmoid,etki_termico,ETK I-Series,Degradação Térmica,oil_temperature,4.146336555480957,33.28
+sigmoid,etki_termico,ETK I-Series,Degradação Térmica,water_temperature,1.6597282886505127,13.32
+sigmoid,etki_termico,ETK I-Series,Degradação Térmica,turboBoost,0.03753771260380745,0.3
+sigmoid,etki_termico,ETK I-Series,Degradação Térmica,rpm,0.03609466925263405,0.29
+sigmoid,etki_termico,ETK I-Series,Degradação Térmica,exhaustTemperature,0.03267129510641098,0.26
+sigmoid,etki_termico,ETK I-Series,Degradação Térmica,wheelspeed,0.01770220510661602,0.14
+sigmoid,etki_termico,ETK I-Series,Degradação Térmica,turboRPM,0.01652713119983673,0.13
+sigmoid,etki_termico,ETK I-Series,Degradação Térmica,exhaust_flow,0.007910497486591339,0.06
+sigmoid,etki_termico,ETK I-Series,Degradação Térmica,engine_load,0.0031468363013118505,0.03
+sigmoid,etki_torque,ETK I-Series,Excesso de Torque,oil_temperature,0.9425328373908997,38.6
+sigmoid,etki_torque,ETK I-Series,Excesso de Torque,engineBlockTemperature,0.8602538108825684,35.23
+sigmoid,etki_torque,ETK I-Series,Excesso de Torque,wheelspeed,0.24067699909210205,9.86
+sigmoid,etki_torque,ETK I-Series,Excesso de Torque,exhaustTemperature,0.13609255850315094,5.57
+sigmoid,etki_torque,ETK I-Series,Excesso de Torque,water_temperature,0.08965153247117996,3.67
+sigmoid,etki_torque,ETK I-Series,Excesso de Torque,rpm,0.05963640287518501,2.44
+sigmoid,etki_torque,ETK I-Series,Excesso de Torque,turboBoost,0.0551968552172184,2.26
+sigmoid,etki_torque,ETK I-Series,Excesso de Torque,turboRPM,0.04165377840399742,1.71
+sigmoid,etki_torque,ETK I-Series,Excesso de Torque,exhaust_flow,0.011109190993010998,0.45
+sigmoid,etki_torque,ETK I-Series,Excesso de Torque,engine_load,0.005284180399030447,0.22
+sigmoid,bolide_termico,Civetta Bolide,Degradação Térmica,engineBlockTemperature,1.2551801204681396,55.94
+sigmoid,bolide_termico,Civetta Bolide,Degradação Térmica,oil_temperature,0.6808087825775146,30.34
+sigmoid,bolide_termico,Civetta Bolide,Degradação Térmica,water_temperature,0.2312842160463333,10.31
+sigmoid,bolide_termico,Civetta Bolide,Degradação Térmica,turboBoost,0.034055087715387344,1.52
+sigmoid,bolide_termico,Civetta Bolide,Degradação Térmica,exhaust_flow,0.017009299248456955,0.76
+sigmoid,bolide_termico,Civetta Bolide,Degradação Térmica,engine_load,0.006287630647420883,0.28
+sigmoid,bolide_termico,Civetta Bolide,Degradação Térmica,exhaustTemperature,0.005609489511698484,0.25
+sigmoid,bolide_termico,Civetta Bolide,Degradação Térmica,rpm,0.005364507902413607,0.24
+sigmoid,bolide_termico,Civetta Bolide,Degradação Térmica,turboRPM,0.00525229936465621,0.23
+sigmoid,bolide_termico,Civetta Bolide,Degradação Térmica,wheelspeed,0.002863992005586624,0.13
+sigmoid,bolide_torque,Civetta Bolide,Excesso de Torque,oil_temperature,2.006971836090088,54.66
+sigmoid,bolide_torque,Civetta Bolide,Excesso de Torque,engineBlockTemperature,0.9668809175491333,26.33
+sigmoid,bolide_torque,Civetta Bolide,Excesso de Torque,wheelspeed,0.2899661958217621,7.9
+sigmoid,bolide_torque,Civetta Bolide,Excesso de Torque,rpm,0.1282796561717987,3.49
+sigmoid,bolide_torque,Civetta Bolide,Excesso de Torque,water_temperature,0.09207778424024582,2.51
+sigmoid,bolide_torque,Civetta Bolide,Excesso de Torque,turboBoost,0.07205865532159805,1.96
+sigmoid,bolide_torque,Civetta Bolide,Excesso de Torque,turboRPM,0.06175752729177475,1.68
+sigmoid,bolide_torque,Civetta Bolide,Excesso de Torque,exhaustTemperature,0.023370955139398575,0.64
+sigmoid,bolide_torque,Civetta Bolide,Excesso de Torque,exhaust_flow,0.023312322795391083,0.63
+sigmoid,bolide_torque,Civetta Bolide,Excesso de Torque,engine_load,0.006999228149652481,0.19
+sigmoid,sunburst_termico,Hirochi Sunburst,Degradação Térmica,engineBlockTemperature,3.15118145942688,89.12
+sigmoid,sunburst_termico,Hirochi Sunburst,Degradação Térmica,oil_temperature,0.1794300377368927,5.07
+sigmoid,sunburst_termico,Hirochi Sunburst,Degradação Térmica,water_temperature,0.1118616908788681,3.16
+sigmoid,sunburst_termico,Hirochi Sunburst,Degradação Térmica,wheelspeed,0.025139033794403076,0.71
+sigmoid,sunburst_termico,Hirochi Sunburst,Degradação Térmica,exhaustTemperature,0.023826349526643753,0.67
+sigmoid,sunburst_termico,Hirochi Sunburst,Degradação Térmica,rpm,0.016800347715616226,0.48
+sigmoid,sunburst_termico,Hirochi Sunburst,Degradação Térmica,exhaust_flow,0.009458523243665695,0.27
+sigmoid,sunburst_termico,Hirochi Sunburst,Degradação Térmica,turboBoost,0.008033606223762035,0.23
+sigmoid,sunburst_termico,Hirochi Sunburst,Degradação Térmica,turboRPM,0.00638977438211441,0.18
+sigmoid,sunburst_termico,Hirochi Sunburst,Degradação Térmica,engine_load,0.0036476433742791414,0.1
+sigmoid,sunburst_torque,Hirochi Sunburst,Excesso de Torque,oil_temperature,4.971583366394043,46.45
+sigmoid,sunburst_torque,Hirochi Sunburst,Excesso de Torque,engineBlockTemperature,4.3251237869262695,40.41
+sigmoid,sunburst_torque,Hirochi Sunburst,Excesso de Torque,water_temperature,0.8520510196685791,7.96
+sigmoid,sunburst_torque,Hirochi Sunburst,Excesso de Torque,wheelspeed,0.23908299207687378,2.23
+sigmoid,sunburst_torque,Hirochi Sunburst,Excesso de Torque,exhaustTemperature,0.12749546766281128,1.19
+sigmoid,sunburst_torque,Hirochi Sunburst,Excesso de Torque,rpm,0.07393168658018112,0.69
+sigmoid,sunburst_torque,Hirochi Sunburst,Excesso de Torque,turboBoost,0.052930139005184174,0.49
+sigmoid,sunburst_torque,Hirochi Sunburst,Excesso de Torque,turboRPM,0.027994709089398384,0.26
+sigmoid,sunburst_torque,Hirochi Sunburst,Excesso de Torque,exhaust_flow,0.018516240641474724,0.17
+sigmoid,sunburst_torque,Hirochi Sunburst,Excesso de Torque,engine_load,0.014238658361136913,0.13
