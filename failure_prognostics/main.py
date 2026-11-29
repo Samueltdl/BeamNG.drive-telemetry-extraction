@@ -27,7 +27,7 @@ from metrics import avaliar_cenario_completo, gerar_tabela_agregada_protocolos
 # =========================================================================================
 
 PASTA_SAIDA = Path(__file__).resolve().parent / "resultados_experimento"
-ATIVACOES_TESTE = ["sigmoid", "linear"]
+ATIVACOES_TESTE = ["sigmoid"]
 EPOCAS_MAX = 150
 JANELA_TENDENCIA_POR_TIPO = {
     "termico": 3,
@@ -219,52 +219,52 @@ def main():
     # -------------------------------------------------------------------------------------
     # CONSOLIDAÇÃO DO DUELO SIGMOID vs. LINEAR
     # -------------------------------------------------------------------------------------
-    df_sig = resultados_resumo["sigmoid"]
-    df_lin = resultados_resumo["linear"]
+    # df_sig = resultados_resumo["sigmoid"]
+    # df_lin = resultados_resumo["linear"]
 
-    comp = pd.merge(
-        df_sig[
-            [
-                "cenario_id", "protocolo", "k_quebra", "k_ecu",
-                "limiar_alerta", "k_alerta", "delta_k_ia", "FP", "FN",
-                "precisao", "recall", "f1_score", "fpr_janelas_base_pct",
-                "razao_pico_base", "mae_rul_colapso", "top1_sensor", "top1_pct",
-            ]
-        ],
-        df_lin[
-            [
-                "cenario_id", "limiar_alerta", "k_alerta", "delta_k_ia", "FP", "FN",
-                "precisao", "recall", "f1_score", "fpr_janelas_base_pct",
-                "razao_pico_base", "mae_rul_colapso", "top1_sensor", "top1_pct",
-            ]
-        ],
-        on="cenario_id",
-        suffixes=("_sig", "_lin"),
-    )
-    comp.to_csv(PASTA_SAIDA / "comparativo_ativacoes_sigmoid_vs_linear.csv", index=False)
+    # comp = pd.merge(
+    #     df_sig[
+    #         [
+    #             "cenario_id", "protocolo", "k_quebra", "k_ecu",
+    #             "limiar_alerta", "k_alerta", "delta_k_ia", "FP", "FN",
+    #             "precisao", "recall", "f1_score", "fpr_janelas_base_pct",
+    #             "razao_pico_base", "mae_rul_colapso", "top1_sensor", "top1_pct",
+    #         ]
+    #     ],
+    #     df_lin[
+    #         [
+    #             "cenario_id", "limiar_alerta", "k_alerta", "delta_k_ia", "FP", "FN",
+    #             "precisao", "recall", "f1_score", "fpr_janelas_base_pct",
+    #             "razao_pico_base", "mae_rul_colapso", "top1_sensor", "top1_pct",
+    #         ]
+    #     ],
+    #     on="cenario_id",
+    #     suffixes=("_sig", "_lin"),
+    # )
+    # comp.to_csv(PASTA_SAIDA / "comparativo_ativacoes_sigmoid_vs_linear.csv", index=False)
 
-    df_agr_total = pd.concat(
-        [resultados_agregado["sigmoid"], resultados_agregado["linear"]], ignore_index=True
-    )
-    df_agr_total.to_csv(PASTA_SAIDA / "comparativo_agregado_sigmoid_vs_linear.csv", index=False)
+    # df_agr_total = pd.concat(
+    #     [resultados_agregado["sigmoid"], resultados_agregado["linear"]], ignore_index=True
+    # )
+    # df_agr_total.to_csv(PASTA_SAIDA / "comparativo_agregado_sigmoid_vs_linear.csv", index=False)
 
     # -------------------------------------------------------------------------------------
     # IMPRESSÃO DO RELATÓRIO COMPARATIVO NO TERMINAL
     # -------------------------------------------------------------------------------------
-    print("\n" + "=" * 96)
-    print("📊 1. DUELO SIGMOID vs. LINEAR — DESEMPENHO POR CENÁRIO (8 BATERIAS)")
-    print("=" * 96)
-    cols_duelo = [
-        "cenario_id", "k_quebra",
-        "k_alerta_sig", "delta_k_ia_sig", "FP_sig", "FN_sig", "f1_score_sig", "razao_pico_base_sig",
-        "k_alerta_lin", "delta_k_ia_lin", "FP_lin", "FN_lin", "f1_score_lin", "razao_pico_base_lin",
-    ]
-    print(comp[cols_duelo].to_string(index=False))
+    # print("\n" + "=" * 96)
+    # print("📊 1. DUELO SIGMOID vs. LINEAR — DESEMPENHO POR CENÁRIO (8 BATERIAS)")
+    # print("=" * 96)
+    # cols_duelo = [
+    #     "cenario_id", "k_quebra",
+    #     "k_alerta_sig", "delta_k_ia_sig", "FP_sig", "FN_sig", "f1_score_sig", "razao_pico_base_sig",
+    #     "k_alerta_lin", "delta_k_ia_lin", "FP_lin", "FN_lin", "f1_score_lin", "razao_pico_base_lin",
+    # ]
+    # print(comp[cols_duelo].to_string(index=False))
 
-    print("\n" + "=" * 96)
-    print("📈 2. RESUMO AGREGADO: SIGMOID vs. LINEAR (MACRO / MICRO F1 E ECU)")
-    print("=" * 96)
-    print(df_agr_total.to_string(index=False))
+    # print("\n" + "=" * 96)
+    # print("📈 2. RESUMO AGREGADO: SIGMOID vs. LINEAR (MACRO / MICRO F1 E ECU)")
+    # print("=" * 96)
+    # print(df_agr_total.to_string(index=False))
 
     for ativacao in ATIVACOES_TESTE:
         df_r = resultados_resumo[ativacao]
