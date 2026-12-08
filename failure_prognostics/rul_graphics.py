@@ -134,7 +134,7 @@ legend_el = [
     Patch(facecolor=cores_estado["DANO_PERMANENTE_130C"], edgecolor="white", label="Dano Permanente (130 °C)"),
     Patch(facecolor=cores_estado["RISCO_QUEBRA_IMINENTE"], edgecolor="white", label="Risco de Quebra Iminente"),
     Patch(facecolor=cores_estado["COLAPSO_CATASTROFICO"], edgecolor="white", label="Colapso Catastrófico"),
-    Line2D([0], [0], marker="v", color="#0d47a1", markersize=7.5, lw=1.8, label="1º Alerta Preditivo da IA"),
+    Line2D([0], [0], marker="v", color="#0d47a1", markersize=7.5, lw=1.8, label="1º Alerta da IA"),
     Line2D([0], [0], marker="^", color="w", markerfacecolor="#6a1b9a", markeredgecolor="#6a1b9a", markersize=7.5, label="1º Alerta da ECU (check_engine)"),
 ]
 ax.legend(handles=legend_el, loc="upper center", ncol=4, bbox_to_anchor=(0.5, -0.13), frameon=True, framealpha=0.96)
